@@ -1,0 +1,54 @@
+{%- comment -%} Reusable counselling form. Usage: {% include lead-form.html source="vs-page" %}  Leads go to site.lead_endpoint (Google Sheet); falls back to WhatsApp when it is empty. {%- endcomment -%}
+<section class="ljf" id="get-counselling" aria-labelledby="ljf-h">
+<style>
+.ljf{max-width:1100px;margin:2.5rem auto;padding:0 1.5rem}.ljf-box{background:var(--bg-surface-alt,#f8fafc);border:1px solid var(--border-light,#e2e8f0);border-radius:16px;padding:1.5rem}
+.ljf h2{margin:0 0 .3rem;font-size:1.35rem}.ljf p.s{margin:0 0 1rem;color:#475569;font-size:.95rem}
+.ljf-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.8rem}.ljf label{display:block;font-size:.85rem;font-weight:600;margin-bottom:.25rem}
+.ljf input,.ljf select{width:100%;padding:.65rem .75rem;border:1px solid #cbd5e1;border-radius:8px;font:inherit;background:#fff}.ljf .bad input,.ljf .bad select{border-color:#dc2626}
+.ljf-c{display:flex;gap:.5rem;align-items:flex-start;margin:.9rem 0;font-size:.85rem;color:#475569}.ljf-c input{width:auto;margin-top:.2rem}
+.ljf button{background:#f97316;color:#fff;border:0;border-radius:10px;padding:.8rem 1.4rem;font-weight:700;font-size:1rem;cursor:pointer}.ljf button:disabled{opacity:.6}
+.ljf-ok{display:none;margin-top:.8rem;padding:.7rem 1rem;border-radius:8px;background:#dcfce7;color:#166534;font-weight:600}.ljf-ok.show{display:block}.ljf .hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+</style>
+<div class="ljf-box"><h2 id="ljf-h">Get free counselling for this programme</h2><p class="s">Share your details and a counsellor will call you with the exact fee, current discounts and admission steps. It is free.</p>
+<form class="ljf-f" data-source="{{ include.source | default: 'page-form' }}" novalidate>
+<div class="ljf-g">
+<div class="fl"><label for="ljf-n">Full name</label><input id="ljf-n" name="name" autocomplete="name" required></div>
+<div class="fl"><label for="ljf-p">Mobile number</label><input id="ljf-p" name="phone" inputmode="numeric" autocomplete="tel" placeholder="10-digit number" required></div>
+<div class="fl"><label for="ljf-q">Highest qualification</label><select id="ljf-q" name="qualification" required><option value="">Select</option><option>12th pass</option><option>Diploma</option><option>Graduate</option><option>Post graduate</option><option>CA / CS / CMA</option></select></div>
+<div class="fl"><label for="ljf-e">Email (optional)</label><input id="ljf-e" name="email" type="email" autocomplete="email"></div>
+</div>
+<div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
+<label class="ljf-c"><input type="checkbox" name="consent"> <span>I agree that UniversityJano may call or WhatsApp me about this enquiry, as described in the <a href="{{ '/privacy-policy.html' | relative_url }}">privacy policy</a>.</span></label>
+<button type="submit">Request free callback</button>
+<div class="ljf-ok" role="status"></div>
+</form></div>
+<script>
+(function(){
+  var f=document.currentScript.parentNode.querySelector('.ljf-f');if(!f)return;
+  var EP="{{ site.lead_endpoint }}",WA="919599128500",ok=f.querySelector('.ljf-ok');
+  function phoneOk(v){v=v.replace(/[\s\-()]/g,'');if(/^(\+?91|0)\d{10}$/.test(v))v=v.replace(/^(\+?91|0)/,'');return /^[6-9]\d{9}$/.test(v)?v:null}
+  function bad(el,on){el.closest('.fl').classList.toggle('bad',on);return !on}
+  [].forEach.call(f.querySelectorAll('input,select'),function(el){el.addEventListener('input',function(){var l=el.closest('.fl');if(l)l.classList.remove('bad')})});
+  f.addEventListener('submit',function(e){
+    e.preventDefault();if(f.elements['website'].value)return;
+    var n=f.elements['name'],p=f.elements['phone'],m=f.elements['email'],q=f.elements['qualification'],c=f.elements['consent'],v=true;
+    v=bad(n,n.value.trim().length<2)&&v;var ph=phoneOk(p.value);v=bad(p,!ph)&&v;
+    v=bad(m,!!m.value.trim()&&!/^\S+@\S+\.\S+$/.test(m.value.trim()))&&v;v=bad(q,!q.value)&&v;
+    if(!c.checked){c.focus();v=false;alert('Please tick the consent box so a counsellor can contact you.')}
+    if(!v)return;
+    var d={source:f.dataset.source,name:n.value.trim(),phone:ph,email:m.value.trim(),qualification:q.value,programme:(document.querySelector('h1')||{}).textContent||document.title,page:location.href};
+    try{var u=new URLSearchParams(location.search);['utm_source','utm_medium','utm_campaign','gclid'].forEach(function(k){if(u.get(k))d[k]=u.get(k)})}catch(x){}
+    var msg='Hi, I want counselling.\nName: '+d.name+'\nPhone: '+d.phone+'\nQualification: '+d.qualification+'\nPage: '+d.page;
+    function done(t){ok.textContent=t;ok.classList.add('show');f.reset()}
+    var btn=f.querySelector('button');btn.disabled=true;
+    if(EP){
+      fetch(EP,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)})
+        .then(function(){done('Thanks '+d.name+'! A counsellor will call you on '+d.phone+'.');btn.disabled=false})
+        .catch(function(){btn.disabled=false;window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank');done('Please send the pre-filled WhatsApp message so our counsellor can reach you.')});
+    }else{
+      btn.disabled=false;window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank');done('Thanks '+d.name+'! WhatsApp has opened with your details. Please tap send so a counsellor can reach you.');
+    }
+  });
+})();
+</script>
+</section>
