@@ -540,7 +540,7 @@ button.chip em{font-style:normal;opacity:.65;margin-left:.3rem}
 </script>
 <script>
 /* Apply form: set an endpoint (Formspree / Google Apps Script / your API) to store leads. Left empty it opens WhatsApp with the details. */
-window.UJ_FORM={endpoint:"",whatsapp:"919599128500"};
+window.UJ_FORM={endpoint:"{{ site.lead_endpoint }}",whatsapp:"919599128500"};
 </script>
 <script>
 /* ---- apply form: validation, WhatsApp / endpoint submit, card -> form preselect ---- */
@@ -556,7 +556,7 @@ window.UJ_FORM={endpoint:"",whatsapp:"919599128500"};
     setTimeout(function(){try{f.elements['name'].focus({preventScroll:true})}catch(x){}},500);
   });
   function bad(el,on){el.closest('.fl').classList.toggle('bad',on);return !on}
-  function phoneOk(v){v=v.replace(/[\s\-()]/g,'').replace(/^(\+?91|0)/,'');return /^[6-9]\d{9}$/.test(v)?v:null}
+  function phoneOk(v){v=v.replace(/[\s\-()]/g,'');if(/^(\+?91|0)\d{10}$/.test(v))v=v.replace(/^(\+?91|0)/,'');return /^[6-9]\d{9}$/.test(v)?v:null}
   f.addEventListener('submit',function(e){
     e.preventDefault();
     if(f.elements['website'].value)return;                       // honeypot
@@ -572,8 +572,8 @@ window.UJ_FORM={endpoint:"",whatsapp:"919599128500"};
     var msg='Hi, I want to apply.\nName: '+d.name+'\nPhone: '+d.phone+(d.email?'\nEmail: '+d.email:'')+(d.city?'\nCity: '+d.city:'')+'\nQualification: '+d.qualification+'\nUniversity: '+d.university+'\nProgramme: '+d.programme;
     function done(text){ok.textContent=text;ok.classList.add('show');f.reset()}
     if(cfg.endpoint){
-      fetch(cfg.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
-        .then(function(r){if(!r.ok)throw 0;done('Thanks '+d.name+'! A counsellor will call you on '+d.phone+'.')})
+      fetch(cfg.endpoint,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(Object.assign({source:'university-page'},d))})
+        .then(function(){done('Thanks '+d.name+'! A counsellor will call you on '+d.phone+'.')})
         .catch(function(){window.open('https://wa.me/'+cfg.whatsapp+'?text='+encodeURIComponent(msg),'_blank');done('Please send the pre-filled WhatsApp message so our counsellor can reach you.')});
     }else{
       window.open('https://wa.me/'+(cfg.whatsapp||'919599128500')+'?text='+encodeURIComponent(msg),'_blank');
