@@ -102,13 +102,16 @@ window.leadStore = {
     this.saveLeads(leads);
 
     // Also push to backend server endpoint asynchronously
-    fetch('/api/leads', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(newLead)
-    }).catch(err => {
-      console.log('Local server offline or mock mode', err);
-    });
+    if (window.LEAD_WEBHOOK_URL) {
+      fetch(window.LEAD_WEBHOOK_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(newLead)
+      }).catch(err => {
+        console.log('Lead webhook sync failed (saved locally regardless)', err);
+      });
+    }
 
     return newLead;
   },
