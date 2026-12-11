@@ -268,6 +268,25 @@ sitemap: true
 </head>
 <body>
 {% include site-header.html %}
+<style>
+.uj-htabs{display:flex;gap:.4rem;background:rgba(255,255,255,.1);padding:.3rem;border-radius:12px;margin-bottom:1.1rem}
+.uj-htab{flex:1;border:0;background:transparent;color:#e2e8f0;padding:.55rem .4rem;border-radius:9px;font:inherit;font-weight:700;font-size:.9rem;cursor:pointer}
+.uj-htab.active{background:var(--orange-500,#f97316);color:#fff}
+.uj-hform .uj-fl{margin-bottom:.75rem}.uj-hform label:not(.uj-hc){display:block;color:#fed7aa;font-size:.78rem;font-weight:700;text-transform:uppercase;margin-bottom:.3rem}
+.uj-hform input:not([type=checkbox]),.uj-hform select{width:100%;background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25);padding:.7rem;border-radius:var(--radius-md,10px);font:inherit}
+.uj-hform input::placeholder{color:#cbd5e1}.uj-hform select option{color:#0f172a;background:#fff}
+.uj-hform .uj-bad input,.uj-hform .uj-bad select{border-color:#f87171}
+.uj-hc{display:flex;gap:.5rem;color:#e2e8f0;font-size:.8rem;margin:.2rem 0 .9rem}.uj-hc input{margin-top:.2rem}
+.uj-hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.uj-lead-msg{margin-top:.7rem;font-weight:600;font-size:.9rem}.uj-lead-msg.uj-okmsg{color:#86efac}.uj-lead-msg.uj-err{color:#fca5a5}
+</style>
+<script>
+function ujHeroTab(w){var l=w==='lead';document.getElementById('ujPaneLead').hidden=!l;document.getElementById('ujPaneWiz').hidden=l;
+var a=document.getElementById('ujTabLead'),b=document.getElementById('ujTabWiz');a.classList.toggle('active',l);b.classList.toggle('active',!l);a.setAttribute('aria-selected',l);b.setAttribute('aria-selected',!l);}
+(function(){function go(){var f=document.getElementById('ujHeroForm');if(f&&window.UJLead)UJLead.attach(f,{source:'home-hero'});}
+if(document.readyState==='complete')go();else window.addEventListener('load',go);})();
+</script>
+
 
 <main>
 
@@ -298,6 +317,29 @@ sitemap: true
         </div>
 
         <div class="hero-interactive-card">
+          <div class="uj-htabs" role="tablist">
+            <button type="button" class="uj-htab active" id="ujTabLead" role="tab" aria-selected="true" aria-controls="ujPaneLead" onclick="ujHeroTab('lead')">Free Counselling</button>
+            <button type="button" class="uj-htab" id="ujTabWiz" role="tab" aria-selected="false" aria-controls="ujPaneWiz" onclick="ujHeroTab('wiz')">Find My University</button>
+          </div>
+          <div id="ujPaneLead" role="tabpanel" aria-labelledby="ujTabLead">
+            <div class="hero-card-header">
+              <div>
+                <span class="hero-card-title">Talk to a Free Counsellor</span>
+                <p style="color:#cbd5e1;font-size:0.85rem;margin-top:0.2rem;">Get exact fees, discounts and the right university for you</p>
+              </div>
+              <span class="badge badge-success">100% Free</span>
+            </div>
+            <form id="ujHeroForm" class="uj-hform" novalidate>
+              <div class="uj-fl"><label for="uhf-n">Full name</label><input id="uhf-n" name="name" autocomplete="name" placeholder="Your name"></div>
+              <div class="uj-fl"><label for="uhf-p">Mobile number</label><input id="uhf-p" name="phone" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number"></div>
+              <div class="uj-fl"><label for="uhf-c">Course you want</label><select id="uhf-c" name="programme" required><option value="">Select a course</option><option>Online MBA</option><option>Online MCA</option><option>Online BBA</option><option>Online BCA</option><option>Online BCom</option><option>Online MCom</option><option>Online BA / MA</option><option>Not sure yet</option></select></div>
+              <div class="uj-hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
+              <label class="uj-hc"><input type="checkbox" name="consent"><span>I agree that UniversityJano may call or WhatsApp me about this enquiry (<a href="/privacy-policy.html" style="color:#fed7aa;">privacy policy</a>).</span></label>
+              <button class="btn btn-primary btn-block uj-pulse-cta" type="submit">Get Free Callback</button>
+              <div class="uj-lead-msg" role="status"></div>
+            </form>
+          </div>
+          <div id="ujPaneWiz" role="tabpanel" aria-labelledby="ujTabWiz" hidden>
           <div class="hero-card-header">
             <div>
               <span class="hero-card-title">Confused Which University?</span>
@@ -328,6 +370,7 @@ sitemap: true
               <div class="trust-chip"><div class="chip-icon"><span class="material-symbols-outlined" style="font-size:18px;">verified</span></div><div class="chip-text"><strong>UGC-DEB</strong><span>Valid</span></div></div>
               <div class="trust-chip"><div class="chip-icon"><span class="material-symbols-outlined" style="font-size:18px;">credit_card_off</span></div><div class="chip-text"><strong>0% EMI</strong><span>No hidden cost</span></div></div>
             </div>
+          </div>
           </div>
         </div>
       </div>
