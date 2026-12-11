@@ -2819,16 +2819,18 @@ window.leadStore = {
     leads.unshift(newLead);
     this.saveLeads(leads);
     // Push every lead to the Google Sheet + email notification webhook
-    fetch(window.LEAD_WEBHOOK_URL, {
-      method: 'POST',
-      mode: 'no-cors',
-      headers: {
-        'Content-Type': 'text/plain;charset=utf-8'
-      },
-      body: JSON.stringify(newLead)
-    })["catch"](function (err) {
-      console.log('Lead webhook sync failed (saved locally regardless)', err);
-    });
+    if (window.LEAD_WEBHOOK_URL) {
+      fetch(window.LEAD_WEBHOOK_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: {
+          'Content-Type': 'text/plain;charset=utf-8'
+        },
+        body: JSON.stringify(newLead)
+      })["catch"](function (err) {
+        console.log('Lead webhook sync failed (saved locally regardless)', err);
+      });
+    }
     return newLead;
   },
   updateLeadStatus: function updateLeadStatus(leadId, newStatus) {

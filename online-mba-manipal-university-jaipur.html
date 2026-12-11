@@ -186,7 +186,7 @@ title: "Online MBA Manipal University Jaipur 2026: Fees ₹1,80,000, Eligibility
 </div>
 <script>
 /* Ads and lead settings. Fill these in; leave empty to disable. */
-window.UJ_ADS={gaId:"",adsId:"",adsLeadLabel:"",metaPixelId:"",endpoint:"",whatsapp:"919599128500",thankYouUrl:""};
+window.UJ_ADS={gaId:"",adsId:"",adsLeadLabel:"",metaPixelId:"",endpoint:"{{ site.lead_endpoint }}",whatsapp:"919599128500",thankYouUrl:""};
 </script>
 <script>
 (function(){
@@ -215,7 +215,7 @@ window.UJ_ADS={gaId:"",adsId:"",adsLeadLabel:"",metaPixelId:"",endpoint:"",whats
   tick();setInterval(tick,1000);
 
   /* ---- 4. forms (hero + bottom share the same logic) ---- */
-  function phoneOk(v){v=v.replace(/[\s\-()]/g,'').replace(/^(\+?91|0)/,'');return /^[6-9]\d{9}$/.test(v)?v:null}
+  function phoneOk(v){v=v.replace(/[\s\-()]/g,'');if(/^(\+?91|0)\d{10}$/.test(v))v=v.replace(/^(\+?91|0)/,'');return /^[6-9]\d{9}$/.test(v)?v:null}
   function mark(el,on){el.closest('.fl').classList.toggle('bad',on);return !on}
   [].forEach.call(document.querySelectorAll('form.lp-form'),function(f){
     [].forEach.call(f.querySelectorAll('input,select'),function(el){el.addEventListener('input',function(){var l=el.closest('.fl');if(l)l.classList.remove('bad')})});
@@ -236,8 +236,8 @@ window.UJ_ADS={gaId:"",adsId:"",adsLeadLabel:"",metaPixelId:"",endpoint:"",whats
       }
       function done(t){ok.textContent=t;ok.classList.add('show');conv();f.reset()}
       if(C.endpoint){
-        fetch(C.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
-          .then(function(r){if(!r.ok)throw 0;done('Thanks '+d.name+'! A counsellor will call you on '+d.phone+'.')})
+        fetch(C.endpoint,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(Object.assign({source:'university-page'},d))})
+          .then(function(){done('Thanks '+d.name+'! A counsellor will call you on '+d.phone+'.')})
           .catch(function(){window.open('https://wa.me/'+(C.whatsapp||'919599128500')+'?text='+encodeURIComponent(msg),'_blank');done('Please send the pre-filled WhatsApp message so our counsellor can reach you.')});
       }else{
         window.open('https://wa.me/'+(C.whatsapp||'919599128500')+'?text='+encodeURIComponent(msg),'_blank');

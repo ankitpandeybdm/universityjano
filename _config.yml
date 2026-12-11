@@ -19,3 +19,6 @@ plugins:
   - jekyll-sitemap
   - jekyll-feed 
 future: true
+
+# Google Apps Script web app URL that appends every lead to the Google Sheet (see lead-sheet-apps-script.gs)
+lead_endpoint: "https://script.google.com/macros/s/AKfycbyGs3n53HgrTD_CfmeEOfeIkWkBFlfE9yR9g_l2GTqWINzx_2YWuId86y_CASk93YaGLQ/exec"
