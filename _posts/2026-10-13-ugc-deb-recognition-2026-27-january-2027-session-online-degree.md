@@ -84,7 +84,7 @@ coverImage: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=f
 <h2>How to shortlist an online university</h2>
 <p>Once you have confirmed approval, compare universities on fees, eligibility, NAAC grade, exam mode and support. UniversityJano shows these details on each university page so you can compare them side by side.</p>
 <ul>
-  <li>Start with the full list on our <a href="/universities/index.html">online universities page</a>.</li>
+  <li>Start with the full list on our <a href="/universities/">online universities page</a>.</li>
   <li>Use the <a href="/compare.html">compare tool</a> to put two universities next to each other.</li>
   <li>Read the university-wise page, for example <a href="/universities/nmims-online.html">NMIMS Online: fees, courses and approvals</a>.</li>
   <li>Looking for the best online schools for MBA? See comparisons like <a href="/vs/nmims-vs-manipal-online-mba.html">NMIMS vs Manipal Online MBA</a>, <a href="/vs/nmims-vs-symbiosis-online-mba.html">NMIMS vs Symbiosis Online MBA</a> and <a href="/vs/nmims-vs-amity-online-mba.html">NMIMS vs Amity Online MBA</a>.</li>

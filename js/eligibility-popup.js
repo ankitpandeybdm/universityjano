@@ -7,7 +7,7 @@
   var DELAY_MS = 5000;                           // wait before showing the popup
   var COOLDOWN_HOURS = 24;                       // after it is closed, stay quiet for this long
   var CLICKED_COOLDOWN_HOURS = 24 * 7;           // after "Check My Eligibility" is clicked
-  var TARGET_URL = "/loan-eligibility-checker.html?ref=popup";
+  var TARGET_URL = "/loan-eligibility-checker.html#ref-popup";
   // Student photo (Unsplash, free to use). To change it, paste any other image URL here.
   var PHOTO = "https://images.unsplash.com/photo-1758612215020-842383aadb9e?auto=format&fit=crop&w=900&q=75";
   var PHOTO_POSITION = "center 30%";             // which part of the photo stays visible when it is cropped

@@ -127,7 +127,7 @@ coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=f
 <div class="cta-box" style="background:#f1f5f9;border-radius:12px;padding:1.75rem;margin-top:2.5rem;text-align:center;">
   <p style="font-weight:700;color:#0b1b3d;margin-bottom:0.5rem;font-size:1.1rem;">Choosing an online Master's degree with NET or academic career plans ahead?</p>
   <p style="color:#334155;margin-bottom:1.25rem;">Compare UGC-DEB approved universities offering online MA, MBA, MCom and MCA programmes — verified approval status, real fees, and 0% EMI options.</p>
-  <a href="{{ '/universities/index.html' | relative_url }}" style="display:inline-block;background:#1d4ed8;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Compare Universities</a>
+  <a href="{{ '/universities/' | relative_url }}" style="display:inline-block;background:#1d4ed8;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Compare Universities</a>
   <a href="{{ '/index.html' | relative_url }}#/counselling" style="display:inline-block;background:transparent;color:#1d4ed8;border:2px solid #1d4ed8;padding:0.6rem 1.35rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Get Free Counselling</a>
   <a href="{{ '/emi-calculator.html' | relative_url }}" style="display:inline-block;background:transparent;color:#1d4ed8;border:2px solid #1d4ed8;padding:0.6rem 1.35rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Plan 0% EMI</a>
 </div>

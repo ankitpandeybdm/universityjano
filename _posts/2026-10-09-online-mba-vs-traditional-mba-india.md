@@ -66,7 +66,7 @@ coverImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=f
 <li>Compare fees and eligibility. Our <a href="{{ '/vs/' | relative_url }}">university comparison pages</a> help, for example <a href="{{ '/vs/nmims-vs-manipal-online-mba.html' | relative_url }}">NMIMS vs Manipal</a> and <a href="{{ '/vs/amity-vs-lpu-online-mba.html' | relative_url }}">Amity vs LPU</a>.</li>
 <li>Ask for realistic outcome details in writing.</li>
 </ol>
-<p>You may also like our <a href="{{ '/blog/2026/08/16/online-mba-vs-regular-mba-2026/' | relative_url }}">earlier comparison of online and regular MBA</a>, the <a href="{{ '/blog/2026/09/30/best-online-mba-in-india-2026/' | relative_url }}">best online MBA in India guide</a>, and our look at the <a href="{{ '/blog/2026/10/09/key-benefits-of-online-mba-for-career-growth-india/' | relative_url }}">benefits of an online MBA for career growth</a>. You can browse all options in our <a href="{{ '/universities/index.html' | relative_url }}">university directory</a> or learn more on our <a href="{{ '/online-mba.html' | relative_url }}">online MBA page</a>.</p>
+<p>You may also like our <a href="{{ '/blog/2026/08/16/online-mba-vs-regular-mba-2026/' | relative_url }}">earlier comparison of online and regular MBA</a>, the <a href="{{ '/blog/2026/09/30/best-online-mba-in-india-2026/' | relative_url }}">best online MBA in India guide</a>, and our look at the <a href="{{ '/blog/2026/10/09/key-benefits-of-online-mba-for-career-growth-india/' | relative_url }}">benefits of an online MBA for career growth</a>. You can browse all options in our <a href="{{ '/universities/' | relative_url }}">university directory</a> or learn more on our <a href="{{ '/online-mba.html' | relative_url }}">online MBA page</a>.</p>
 
 <h2>Frequently Asked Questions</h2>
 
@@ -94,5 +94,5 @@ coverImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=f
   <p style="font-weight:700;color:#2a4466;margin-bottom:0.5rem;font-size:1.1rem;">Still deciding between an online and a regular MBA?</p>
   <p style="color:#4a5b73;margin-bottom:1.25rem;">Get a free, honest comparison from our counselling team, with no pressure.</p>
   <a href="https://wa.me/919599128500" style="display:inline-block;background:#3cb878;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">💬 Chat on WhatsApp</a>
-  <a href="{{ '/universities/index.html' | relative_url }}" style="display:inline-block;background:transparent;color:#3f72c4;border:2px solid #3f72c4;padding:0.65rem 1.45rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Browse All Universities</a>
+  <a href="{{ '/universities/' | relative_url }}" style="display:inline-block;background:transparent;color:#3f72c4;border:2px solid #3f72c4;padding:0.65rem 1.45rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Browse All Universities</a>
 </div>

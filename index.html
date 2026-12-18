@@ -302,17 +302,17 @@ if(document.readyState==='complete')go();else window.addEventListener('load',go)
           <div class="hero-search-box">
             <div class="search-input-wrap">
               <span class="material-symbols-outlined" style="color:var(--navy-900);">search</span>
-              <input id="homeUniversitySearch" type="text" placeholder="Search by University (e.g. Manipal, Amity) or Degree (MBA, MCA)..." onkeydown="if(event.key==='Enter'){window.location.href='/universities/index.html?q='+encodeURIComponent(this.value);}">
+              <input id="homeUniversitySearch" type="text" placeholder="Search by University (e.g. Manipal, Amity) or Degree (MBA, MCA)..." onkeydown="if(event.key==='Enter'){window.location.href='/universities/?q='+encodeURIComponent(this.value);}">
             </div>
-            <button class="btn btn-primary btn-lg" onclick="window.location.href='/universities/index.html?q='+encodeURIComponent(document.getElementById('homeUniversitySearch').value)">Search <span class="material-symbols-outlined" style="font-size:18px;">arrow_forward</span></button>
+            <button class="btn btn-primary btn-lg" onclick="window.location.href='/universities/?q='+encodeURIComponent(document.getElementById('homeUniversitySearch').value)">Search <span class="material-symbols-outlined" style="font-size:18px;">arrow_forward</span></button>
           </div>
 
           <div class="hero-degree-pills">
             <span>Popular:</span>
-            <button class="degree-pill-btn" onclick="window.location.href='/universities/index.html?q=MBA'">Online MBA</button>
-            <button class="degree-pill-btn" onclick="window.location.href='/universities/index.html?q=MCA'">Online MCA</button>
-            <button class="degree-pill-btn" onclick="window.location.href='/universities/index.html?q=BBA'">Online BBA</button>
-            <button class="degree-pill-btn" onclick="window.location.href='/universities/index.html?q=Data%20Science'">Data Science &amp; AI</button>
+            <button class="degree-pill-btn" onclick="window.location.href='/universities/?q=MBA'">Online MBA</button>
+            <button class="degree-pill-btn" onclick="window.location.href='/universities/?q=MCA'">Online MCA</button>
+            <button class="degree-pill-btn" onclick="window.location.href='/universities/?q=BBA'">Online BBA</button>
+            <button class="degree-pill-btn" onclick="window.location.href='/universities/?q=Data%20Science'">Data Science &amp; AI</button>
           </div>
         </div>
 
@@ -465,7 +465,7 @@ if(document.readyState==='complete')go();else window.addEventListener('load',go)
       </a>
     </div>
     <div style="text-align:center;margin-top:2rem;">
-      <a href="/universities/index.html" class="btn btn-navy btn-lg">See All 25+ Universities &rarr;</a>
+      <a href="/universities/" class="btn btn-navy btn-lg">See All 25+ Universities &rarr;</a>
     </div>
   </section>
 
@@ -573,7 +573,7 @@ if(document.readyState==='complete')go();else window.addEventListener('load',go)
           <div>
             <h3>Know your exam mode, then apply</h3>
             <p>Remote-proctored from home, or pen-and-paper at a study centre? It changes your semester plans. Check it before you pay.</p>
-            <a href="/universities/index.html">Browse all universities &rarr;</a>
+            <a href="/universities/">Browse all universities &rarr;</a>
           </div>
         </li>
       </ol>
@@ -853,7 +853,7 @@ function selectBudget(el) {
 }
 function runWizard() {
   const degree = document.getElementById('wizardDegree').value;
-  window.location.href = '/universities/index.html?q=' + encodeURIComponent(degree) + '&maxFee=' + wizardBudget;
+  window.location.href = '/universities/?q=' + encodeURIComponent(degree) + '&maxFee=' + wizardBudget;
 }
 
 // EMI Calculator

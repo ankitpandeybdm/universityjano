@@ -35,9 +35,9 @@ function App() {
     if (hash.startsWith('#/university/')) {
       const slug = hash.replace('#/university/', '');
       const found = universities.find(u => u.slug === slug || u.id === slug);
-      window.location.replace(found ? `/universities/${found.slug}.html` : '/universities/index.html');
+      window.location.replace(found ? `/universities/${found.slug}.html` : '/universities/');
     } else if (hash === '#/universities') {
-      window.location.replace('/universities/index.html');
+      window.location.replace('/universities/');
     } else if (hash === '#/compare') {
       window.location.replace('/compare.html');
     } else if (hash === '#/roi-calculator') {
@@ -57,7 +57,7 @@ function App() {
     if (pageName === 'university' && uni) {
       window.location.href = `/universities/${uni.slug}.html`;
     } else if (pageName === 'universities') {
-      window.location.href = `/universities/index.html`;
+      window.location.href = `/universities/`;
     } else if (pageName === 'compare') {
       window.location.href = `/compare.html`;
     } else if (pageName === 'roi-calculator') {

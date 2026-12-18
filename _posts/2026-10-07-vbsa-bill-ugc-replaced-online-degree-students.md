@@ -62,7 +62,7 @@ coverImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=f
 <div class="cta-box" style="background:#eef2f7;border-radius:12px;padding:1.5rem;margin:2rem 0;text-align:center;">
   <p style="font-weight:600;color:#2a4466;margin-bottom:0.75rem;">Not sure which recognised university fits you?</p>
   <a href="https://wa.me/919599128500" style="display:inline-block;background:#3cb878;color:#fff;padding:0.65rem 1.4rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">💬 Ask on WhatsApp</a>
-  <a href="{{ '/universities/index.html' | relative_url }}" style="display:inline-block;background:transparent;color:#3f72c4;border:2px solid #3f72c4;padding:0.6rem 1.35rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Browse All Universities</a>
+  <a href="{{ '/universities/' | relative_url }}" style="display:inline-block;background:transparent;color:#3f72c4;border:2px solid #3f72c4;padding:0.6rem 1.35rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Browse All Universities</a>
 </div>
 
 <h2>Frequently Asked Questions</h2>

@@ -21,10 +21,10 @@ coverImage: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=f
 
 <h2>What does "online" mean in UGC terms?</h2>
 <p>In UGC's language, "online programme" is a separate category from ODL. An online programme is delivered through a learning platform, typically with live sessions, recorded lectures, digital study material, assignments and online assessments. The exact mix depends on the university.</p>
-<p>On UniversityJano you can browse these under <a href="/universities/index.html">Online Universities</a>, which list UGC-DEB approved programmes with live and recorded classes.</p>
+<p>On UniversityJano you can browse these under <a href="/universities/">Online Universities</a>, which list UGC-DEB approved programmes with live and recorded classes.</p>
 
 <h2>What does ODL (distance learning) mean?</h2>
-<p>Open and Distance Learning is the evolved form of what people used to call correspondence courses. The learner studies mostly on their own with study material, and appears for exams, often at exam centres. Support such as contact classes or portals varies by university. You can see these programmes on our <a href="/universities/index.html?mode=distance">Distance Learning (ODL) page</a>.</p>
+<p>Open and Distance Learning is the evolved form of what people used to call correspondence courses. The learner studies mostly on their own with study material, and appears for exams, often at exam centres. Support such as contact classes or portals varies by university. You can see these programmes on our <a href="/universities/?mode=distance">Distance Learning (ODL) page</a>.</p>
 
 <h2>Online vs ODL: side-by-side comparison</h2>
 <table>
@@ -101,7 +101,7 @@ coverImage: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=f
 <p>Be careful of anyone selling a course that does not appear on these lists. Our guide on <a href="/blog/2026/10/09/how-to-verify-fake-universities-in-india/">how to verify a fake university</a> lists seven checks.</p>
 
 <h2>What about regular (on-campus) degrees?</h2>
-<p>If you can attend classes full time, a regular degree is another option, with campus life and networking. Compare all three modes on our <a href="/universities/index.html">universities page</a>, including <a href="/universities/index.html?mode=regular">regular universities</a>. For the MBA decision specifically, see <a href="/blog/2026/10/09/online-mba-vs-traditional-mba-india/">online MBA vs traditional MBA</a>.</p>
+<p>If you can attend classes full time, a regular degree is another option, with campus life and networking. Compare all three modes on our <a href="/universities/">universities page</a>, including <a href="/universities/?mode=regular">regular universities</a>. For the MBA decision specifically, see <a href="/blog/2026/10/09/online-mba-vs-traditional-mba-india/">online MBA vs traditional MBA</a>.</p>
 
 <h2>Frequently asked questions</h2>
 

@@ -2940,7 +2940,7 @@ window.Header = function (_ref) {
       return handleNavClick('home');
     }
   }, "\uD83C\uDFE0 Home")), React.createElement("li", null, React.createElement("a", {
-    href: "/universities/index.html",
+    href: "/universities/",
     className: "nav-link ".concat(activePage === 'universities' ? 'active' : ''),
     style: {
       textDecoration: 'none'
@@ -3041,7 +3041,7 @@ window.Header = function (_ref) {
   }, React.createElement("span", {
     className: "link-icon"
   }, "\uD83C\uDFE0"), " Home")), React.createElement("li", null, React.createElement("a", {
-    href: "/universities/index.html",
+    href: "/universities/",
     className: "mobile-drawer-link"
   }, React.createElement("span", {
     className: "link-icon"
@@ -3085,22 +3085,22 @@ window.Header = function (_ref) {
   }, "Popular Online Degrees"), React.createElement("ul", {
     className: "mobile-drawer-links"
   }, React.createElement("li", null, React.createElement("a", {
-    href: "/universities/index.html?degree=MBA",
+    href: "/universities/?degree=MBA",
     className: "mobile-drawer-link"
   }, React.createElement("span", {
     className: "link-icon"
   }, "\uD83C\uDF93"), " Online MBA Programs")), React.createElement("li", null, React.createElement("a", {
-    href: "/universities/index.html?degree=MCA",
+    href: "/universities/?degree=MCA",
     className: "mobile-drawer-link"
   }, React.createElement("span", {
     className: "link-icon"
   }, "\uD83D\uDCBB"), " Online MCA Programs")), React.createElement("li", null, React.createElement("a", {
-    href: "/universities/index.html?degree=BBA",
+    href: "/universities/?degree=BBA",
     className: "mobile-drawer-link"
   }, React.createElement("span", {
     className: "link-icon"
   }, "\uD83D\uDCCA"), " Online BBA Programs")), React.createElement("li", null, React.createElement("a", {
-    href: "/universities/index.html?degree=BCA",
+    href: "/universities/?degree=BCA",
     className: "mobile-drawer-link"
   }, React.createElement("span", {
     className: "link-icon"
@@ -3142,7 +3142,7 @@ window.Header = function (_ref) {
   }, "\uD83C\uDFE0"), React.createElement("span", {
     className: "dock-label"
   }, "Home")), React.createElement("a", {
-    href: "/universities/index.html",
+    href: "/universities/",
     className: "dock-item"
   }, React.createElement("span", {
     className: "dock-icon"
@@ -8308,9 +8308,9 @@ function App() {
       var found = universities.find(function (u) {
         return u.slug === slug || u.id === slug;
       });
-      window.location.replace(found ? "/universities/".concat(found.slug, ".html") : '/universities/index.html');
+      window.location.replace(found ? "/universities/".concat(found.slug, ".html") : '/universities/');
     } else if (hash === '#/universities') {
-      window.location.replace('/universities/index.html');
+      window.location.replace('/universities/');
     } else if (hash === '#/compare') {
       window.location.replace('/compare.html');
     } else if (hash === '#/roi-calculator') {
@@ -8329,7 +8329,7 @@ function App() {
     if (pageName === 'university' && uni) {
       window.location.href = "/universities/".concat(uni.slug, ".html");
     } else if (pageName === 'universities') {
-      window.location.href = "/universities/index.html";
+      window.location.href = "/universities/";
     } else if (pageName === 'compare') {
       window.location.href = "/compare.html";
     } else if (pageName === 'roi-calculator') {

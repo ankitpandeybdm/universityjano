@@ -125,3 +125,5 @@ Treat any third-party fee figure as directional rather than final, since numbers
 ## Compare Before You Commit
 
 Both Chandigarh University Online and Uttaranchal University Online are legitimate, UGC-DEB approved paths to a valid degree — the right pick depends on your budget and priorities, not marketing noise. [Compare both universities](https://universityjano.com/compare.html) side by side on our platform, check your EMI options with our [fee calculator](https://universityjano.com/emi-calculator.html), and confirm current UGC-DEB approval with our [free verifier](https://universityjano.com/ugc-verifier.html) before you enrol anywhere.
+
+**Want the full Uttaranchal programme details?** Read our [Uttaranchal University Online MBA guide](https://universityjano.com/online-mba-uttaranchal-university.html) for all 8 specialisations, the semester-wise syllabus, eligibility and admission steps from the official brochure. For the Chandigarh side, see the [Chandigarh University Online MBA page](https://universityjano.com/online-mba-chandigarh-university.html).

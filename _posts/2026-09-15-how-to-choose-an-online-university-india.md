@@ -101,6 +101,6 @@ coverImage: "https://images.unsplash.com/photo-1682426526537-9c80bcd1fd8b?auto=f
 <div class="cta-box" style="background:#f1f5f9;border-radius:12px;padding:1.75rem;margin-top:2.5rem;text-align:center;">
   <p style="font-weight:700;color:#0b1b3d;margin-bottom:0.5rem;font-size:1.1rem;">Ready to build your shortlist?</p>
   <p style="color:#334155;margin-bottom:1.25rem;">Compare real fees, NAAC grades and placement data across 25+ UGC-DEB approved universities — free, no signup wall.</p>
-  <a href="{{ '/universities/index.html' | relative_url }}" style="display:inline-block;background:#1d4ed8;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Browse Universities</a>
+  <a href="{{ '/universities/' | relative_url }}" style="display:inline-block;background:#1d4ed8;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Browse Universities</a>
   <a href="https://wa.me/919599128500" style="display:inline-block;background:#25D366;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">💬 Chat on WhatsApp</a>
 </div>

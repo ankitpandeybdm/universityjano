@@ -72,7 +72,7 @@ coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=form
 <p>Many employers sponsor WILP for staff. See our post on <a href="{{ '/blog/employers-accept-online-degrees-india-2026/' | relative_url }}">whether employers accept online degrees</a>.</p>
 
 <h2>Final Word</h2>
-<p>Treat a WILP degree as valid on paper if it is from a UGC-recognised university, but verify acceptance for each government post. Read the notification, confirm in writing, and keep your documents safe. If you are still choosing a programme, compare options in our <a href="{{ '/universities/index.html' | relative_url }}">university directory</a> and the <a href="{{ '/vs/' | relative_url }}">head-to-head comparisons</a>.</p>
+<p>Treat a WILP degree as valid on paper if it is from a UGC-recognised university, but verify acceptance for each government post. Read the notification, confirm in writing, and keep your documents safe. If you are still choosing a programme, compare options in our <a href="{{ '/universities/' | relative_url }}">university directory</a> and the <a href="{{ '/vs/' | relative_url }}">head-to-head comparisons</a>.</p>
 
 <p><em>Last updated: 9 October 2026. Based on UGC regulations and public notices, Ministry of Education replies in Parliament, and BITS Pilani WILP information. Recruitment rules change, so always confirm with the official notification and the recruiting body before enrolling.</em></p>
 
@@ -80,5 +80,5 @@ coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=form
   <p style="font-weight:700;color:#2a4466;margin-bottom:0.5rem;font-size:1.1rem;">Choosing a WILP or online programme as a working professional?</p>
   <p style="color:#4a5b73;margin-bottom:1.25rem;">Get a free, honest comparison from our counselling team, with no pressure.</p>
   <a href="https://wa.me/919599128500" style="display:inline-block;background:#3cb878;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">💬 Chat on WhatsApp</a>
-  <a href="{{ '/universities/index.html' | relative_url }}" style="display:inline-block;background:transparent;color:#3f72c4;border:2px solid #3f72c4;padding:0.65rem 1.45rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Browse All Universities</a>
+  <a href="{{ '/universities/' | relative_url }}" style="display:inline-block;background:transparent;color:#3f72c4;border:2px solid #3f72c4;padding:0.65rem 1.45rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Browse All Universities</a>
 </div>

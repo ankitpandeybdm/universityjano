@@ -74,7 +74,7 @@ coverImage: "https://images.unsplash.com/photo-1758518730384-be3d205838e8?auto=f
 
 <div class="cta-box" style="background:#f1f5f9;border-radius:12px;padding:1.5rem;margin:2rem 0;text-align:center;">
   <p style="font-weight:600;color:#0b1b3d;margin-bottom:0.75rem;">Compare placement support across universities before you choose</p>
-  <a href="{{ '/universities/index.html' | relative_url }}" style="display:inline-block;background:#1d4ed8;color:#fff;padding:0.65rem 1.4rem;border-radius:8px;text-decoration:none;font-weight:600;">Compare Universities →</a>
+  <a href="{{ '/universities/' | relative_url }}" style="display:inline-block;background:#1d4ed8;color:#fff;padding:0.65rem 1.4rem;border-radius:8px;text-decoration:none;font-weight:600;">Compare Universities →</a>
 </div>
 
 <h2>How to Maximise Your Own Placement Outcome</h2>

@@ -55,7 +55,7 @@ window.Header = function({
             </li>
             <li>
               <a 
-                href="/universities/index.html"
+                href="/universities/"
                 className={`nav-link ${activePage === 'universities' ? 'active' : ''}`}
                 style={{ textDecoration: 'none' }}
               >
@@ -163,7 +163,7 @@ window.Header = function({
               </a>
             </li>
             <li>
-              <a href="/universities/index.html" className="mobile-drawer-link">
+              <a href="/universities/" className="mobile-drawer-link">
                 <span className="link-icon">🏫</span> All 25+ Online Universities
                 <span className="mobile-drawer-badge">Directory</span>
               </a>
@@ -198,10 +198,10 @@ window.Header = function({
 
           <div className="mobile-drawer-section-title" style={{ marginTop: '1.25rem' }}>Popular Online Degrees</div>
           <ul className="mobile-drawer-links">
-            <li><a href="/universities/index.html?degree=MBA" className="mobile-drawer-link"><span className="link-icon">🎓</span> Online MBA Programs</a></li>
-            <li><a href="/universities/index.html?degree=MCA" className="mobile-drawer-link"><span className="link-icon">💻</span> Online MCA Programs</a></li>
-            <li><a href="/universities/index.html?degree=BBA" className="mobile-drawer-link"><span className="link-icon">📊</span> Online BBA Programs</a></li>
-            <li><a href="/universities/index.html?degree=BCA" className="mobile-drawer-link"><span className="link-icon">⚡</span> Online BCA Programs</a></li>
+            <li><a href="/universities/?degree=MBA" className="mobile-drawer-link"><span className="link-icon">🎓</span> Online MBA Programs</a></li>
+            <li><a href="/universities/?degree=MCA" className="mobile-drawer-link"><span className="link-icon">💻</span> Online MCA Programs</a></li>
+            <li><a href="/universities/?degree=BBA" className="mobile-drawer-link"><span className="link-icon">📊</span> Online BBA Programs</a></li>
+            <li><a href="/universities/?degree=BCA" className="mobile-drawer-link"><span className="link-icon">⚡</span> Online BCA Programs</a></li>
           </ul>
         </div>
 
@@ -221,7 +221,7 @@ window.Header = function({
           <span className="dock-icon">🏠</span>
           <span className="dock-label">Home</span>
         </a>
-        <a href="/universities/index.html" className="dock-item">
+        <a href="/universities/" className="dock-item">
           <span className="dock-icon">🏫</span>
           <span className="dock-label">Colleges</span>
         </a>

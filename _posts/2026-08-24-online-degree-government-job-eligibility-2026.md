@@ -89,5 +89,5 @@ coverImage: "https://images.unsplash.com/photo-1575380067530-f9011a5af3ec?auto=f
   <p style="color:#334155;margin-bottom:1.25rem;">Get a free, honest comparison from our counselling team — verified approval status, real fees, real placement data.</p>
   <a href="{{ '/index.html' | relative_url }}#/counselling" style="display:inline-block;background:#1d4ed8;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Get Free Counselling</a>
   <a href="https://wa.me/919599128500" style="display:inline-block;background:#25D366;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">💬 Chat on WhatsApp</a>
-  <a href="{{ '/universities/index.html' | relative_url }}" style="display:inline-block;background:transparent;color:#1d4ed8;border:2px solid #1d4ed8;padding:0.6rem 1.35rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Compare Universities</a>
+  <a href="{{ '/universities/' | relative_url }}" style="display:inline-block;background:transparent;color:#1d4ed8;border:2px solid #1d4ed8;padding:0.6rem 1.35rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Compare Universities</a>
 </div>

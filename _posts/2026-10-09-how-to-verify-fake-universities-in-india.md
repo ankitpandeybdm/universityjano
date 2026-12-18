@@ -72,7 +72,7 @@ coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=form
 </ol>
 
 <h2>Pick a Genuine Option</h2>
-<p>If you are starting fresh, choose from recognised universities and compare them on facts. Our <a href="{{ '/universities/index.html' | relative_url }}">university directory</a> lists recognised options, the <a href="{{ '/online-mba-schools-in-india.html' | relative_url }}">online MBA schools list</a> compares fees and NAAC grades, and our guide on <a href="{{ '/blog/2026/09/15/how-to-choose-an-online-university-india/' | relative_url }}">how to choose an online university</a> walks through the decision. You can also see our picks of the <a href="{{ '/blog/2026/09/30/best-ugc-approved-online-university-india-2026/' | relative_url }}">best UGC approved online universities</a>.</p>
+<p>If you are starting fresh, choose from recognised universities and compare them on facts. Our <a href="{{ '/universities/' | relative_url }}">university directory</a> lists recognised options, the <a href="{{ '/online-mba-schools-in-india.html' | relative_url }}">online MBA schools list</a> compares fees and NAAC grades, and our guide on <a href="{{ '/blog/2026/09/15/how-to-choose-an-online-university-india/' | relative_url }}">how to choose an online university</a> walks through the decision. You can also see our picks of the <a href="{{ '/blog/2026/09/30/best-ugc-approved-online-university-india-2026/' | relative_url }}">best UGC approved online universities</a>.</p>
 
 <h2>Frequently Asked Questions</h2>
 
@@ -100,5 +100,5 @@ coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=form
   <p style="font-weight:700;color:#2a4466;margin-bottom:0.5rem;font-size:1.1rem;">Not sure if a university is genuine? Ask before you pay.</p>
   <p style="color:#4a5b73;margin-bottom:1.25rem;">Get a free, honest comparison from our counselling team, with no pressure.</p>
   <a href="https://wa.me/919599128500" style="display:inline-block;background:#3cb878;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">💬 Chat on WhatsApp</a>
-  <a href="{{ '/universities/index.html' | relative_url }}" style="display:inline-block;background:transparent;color:#3f72c4;border:2px solid #3f72c4;padding:0.65rem 1.45rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Browse All Universities</a>
+  <a href="{{ '/universities/' | relative_url }}" style="display:inline-block;background:transparent;color:#3f72c4;border:2px solid #3f72c4;padding:0.65rem 1.45rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Browse All Universities</a>
 </div>
