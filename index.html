@@ -333,9 +333,11 @@ if(document.readyState==='complete')go();else window.addEventListener('load',go)
               <div class="uj-fl"><label for="uhf-n">Full name</label><input id="uhf-n" name="name" autocomplete="name" placeholder="Your name"></div>
               <div class="uj-fl"><label for="uhf-p">Mobile number</label><input id="uhf-p" name="phone" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number"></div>
               <div class="uj-fl"><label for="uhf-c">Course you want</label><select id="uhf-c" name="programme" required><option value="">Select a course</option><option>Online MBA</option><option>Online MCA</option><option>Online BBA</option><option>Online BCA</option><option>Online BCom</option><option>Online MCom</option><option>Online BA / MA</option><option>Not sure yet</option></select></div>
+              <div class="uj-fl"><label for="uhf-t">Best time to call</label><select id="uhf-t" name="call_time"><option>Anytime 10 AM to 7 PM</option><option>Morning (10 AM to 1 PM)</option><option>Afternoon (1 PM to 5 PM)</option><option>Evening (5 PM to 8 PM)</option></select></div>
+              <div class="uj-fl"><label for="uhf-m">How should we reach you?</label><select id="uhf-m" name="contact_pref"><option value="call">Call me once</option><option value="whatsapp">WhatsApp only, no calls</option></select></div>
               <div class="uj-hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
-              <label class="uj-hc"><input type="checkbox" name="consent"><span>I agree that UniversityJano may call or WhatsApp me about this enquiry (<a href="/privacy-policy.html" style="color:#fed7aa;">privacy policy</a>).</span></label>
-              <button class="btn btn-primary btn-block uj-pulse-cta" type="submit">Get Free Callback</button>
+              <label class="uj-hc"><input type="checkbox" name="consent"><span>I agree that UniversityJano may contact me once, the way I chose above, about this enquiry. No more calls or messages unless I ask. See the <a href="/our-promise.html" style="color:#fed7aa;">No-Pressure Promise</a> and <a href="/privacy-policy.html" style="color:#fed7aa;">privacy policy</a>.</span></label>
+              <button class="btn btn-primary btn-block uj-pulse-cta" type="submit">Get My One Callback</button>
               <div class="uj-lead-msg" role="status"></div>
             </form>
           </div>
@@ -374,6 +376,16 @@ if(document.readyState==='complete')go();else window.addEventListener('load',go)
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ============ NO-PRESSURE PROMISE ============ -->
+  <section class="ujp-strip" aria-label="UJ No-Pressure Promise">
+    <style>.ujp-strip{background:#fff7ed;border-top:1px solid #fed7aa;border-bottom:1px solid #fed7aa;padding:1.1rem 0}.ujp-in{max-width:1180px;margin:0 auto;padding:0 1.5rem;display:flex;flex-wrap:wrap;gap:.9rem 2rem;align-items:center;justify-content:space-between}.ujp-t{display:flex;gap:.7rem;align-items:center;font-size:1.02rem;color:#0f172a}.ujp-t b{font-size:1.1rem}.ujp-l{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:0;padding:0;list-style:none;color:#334155;font-size:.92rem}.ujp-l li:before{content:"\2713\00a0";color:#16a34a;font-weight:700}.ujp-a{font-weight:700;color:#c2410c;text-decoration:none;white-space:nowrap}.ujp-a:hover{text-decoration:underline}</style>
+    <div class="ujp-in">
+      <div class="ujp-t"><span aria-hidden="true" style="font-size:1.6rem">🛡️</span><span><b>UJ No-Pressure Promise:</b> call tabhi, jab aap kaho.</span></div>
+      <ul class="ujp-l"><li>One call, at your chosen time</li><li>WhatsApp-only option</li><li>Say "stop" once, we stop</li></ul>
+      <a class="ujp-a" href="/our-promise.html">Read our promise &rarr;</a>
     </div>
   </section>
 
