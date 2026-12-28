@@ -9,6 +9,7 @@ author: "Team UniversityJano"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1200&q=80"
 ---
+<div style="background:#ecfdf5;border:1px solid #86efac;border-radius:10px;padding:1rem 1.25rem;margin:1rem 0 1.5rem;"><strong>Update, 28 December 2026:</strong> IGNOU has opened January 2027 <strong>fresh admission</strong> (from 21 December 2026, last date <strong>15 February 2027</strong>) and its re-registration closes on <strong>31 January 2027</strong>. Read the full guide: <a href="/blog/2026/12/28/ignou-january-2027-fresh-admission-last-date-15-february-how-to-apply-online-vs-odl/" style="color:#1d4ed8;font-weight:600;">IGNOU January 2027 fresh admission: last date, how to apply, ODL vs online</a>.</div>
 <p>With the January 2027 batch only weeks away, the question on every applicant's mind is simple: <strong>what is the last date?</strong> The honest answer on <strong>4 December 2026</strong> is more careful than the dates you may see on agent websites and social media. This guide separates what is confirmed from what is only a pattern, shows how the same deadline behaved in earlier sessions, explains why your university's own cut-off matters more than the UGC date, and gives you a week-by-week plan so you apply in time without relying on an extension.</p>
 
 <h2>Quick Answer</h2>
@@ -32,7 +33,7 @@ coverImage: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=f
 <tr><td style="padding:0.5rem 0.75rem;border-bottom:1px solid #e2e8f0;">Last date for the August 2026 session</td><td style="padding:0.5rem 0.75rem;border-bottom:1px solid #e2e8f0;">Confirmed. 13 October 2026, as shown on the DEB portal. That intake has closed</td></tr>
 <tr><td style="padding:0.5rem 0.75rem;border-bottom:1px solid #e2e8f0;">UGC-DEB last date for student admission, January-February 2027</td><td style="padding:0.5rem 0.75rem;border-bottom:1px solid #e2e8f0;">Not found. Not yet announced in the sources we checked</td></tr>
 <tr><td style="padding:0.5rem 0.75rem;border-bottom:1px solid #e2e8f0;">Which programmes and universities are approved for January-February 2027</td><td style="padding:0.5rem 0.75rem;border-bottom:1px solid #e2e8f0;">Check the DEB portal. Applying for recognition is not the same as being approved</td></tr>
-<tr><td style="padding:0.5rem 0.75rem;border-bottom:1px solid #e2e8f0;">IGNOU January 2027 admission window</td><td style="padding:0.5rem 0.75rem;border-bottom:1px solid #e2e8f0;">Not officially confirmed in the sources we found. One education site expects forms from about 15 December 2026, and the previous cycle opened on 16 December 2025</td></tr>
+<tr><td style="padding:0.5rem 0.75rem;border-bottom:1px solid #e2e8f0;">IGNOU January 2027 admission window</td><td style="padding:0.5rem 0.75rem;border-bottom:1px solid #e2e8f0;">Updated 28 December 2026: fresh admission opened on 21 December 2026 and closes on 15 February 2027, as reported from IGNOU's portals. Re-registration closes on 31 January 2027</td></tr>
 </table>
 <p>For a fuller overview of how the sessions work, read our <a href="/blog/2026/11/15/online-degree-admission-2027-calendar-january-july-intake-ug-pg/" style="color:#1d4ed8;font-weight:600;">online degree admission 2027 calendar</a> and <a href="/blog/2026/10/17/january-2027-online-degree-admission-join-now-or-wait/" style="color:#1d4ed8;font-weight:600;">January 2027 admission: join now or wait</a>.</p>
 
@@ -67,7 +68,7 @@ coverImage: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=f
 <p>This is a planning guide, not an official schedule. Our step-by-step guide to the <a href="/blog/2026/11/18/online-mba-admission-process-2027-steps-documents-checklist/" style="color:#1d4ed8;font-weight:600;">online MBA admission process</a> covers each stage in detail.</p>
 
 <h2>IGNOU and Open Universities: Separate Calendars</h2>
-<p>IGNOU and other open universities run their own admission calendars, and their dates can differ from private online universities. For IGNOU's January 2026 session, registration was extended to 30 March 2026 from an earlier date, and for January 2027 a fresh schedule was still awaited in the sources we found. See our guide to <a href="/blog/2026/11/18/ignou-online-mba-2027-fees-eligibility-january-admission-vs-private/" style="color:#1d4ed8;font-weight:600;">IGNOU Online MBA 2027</a> for fees and eligibility, and check IGNOU's official admission portal for the live schedule.</p>
+<p>IGNOU and other open universities run their own admission calendars, and their dates can differ from private online universities. For IGNOU's January 2026 session, registration was extended to 30 March 2026 from an earlier date, and for January 2027 fresh admission opened on 21 December 2026 with a last date of 15 February 2027 (updated 28 December 2026; see our <a href="/blog/2026/12/28/ignou-january-2027-fresh-admission-last-date-15-february-how-to-apply-online-vs-odl/" style="color:#1d4ed8;font-weight:600;">IGNOU fresh admission guide</a>). See our guide to <a href="/blog/2026/11/18/ignou-online-mba-2027-fees-eligibility-january-admission-vs-private/" style="color:#1d4ed8;font-weight:600;">IGNOU Online MBA 2027</a> for fees and eligibility, and check IGNOU's official admission portal for the live schedule.</p>
 
 <h2>Common Mistakes Near the Deadline</h2>
 <ul>
@@ -94,7 +95,7 @@ coverImage: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=f
 <p>Some websites show 31 December 2026 as the last date for particular universities. That is not a UGC date and the pages are not always consistent, so confirm on the university's own portal.</p>
 
 <h3>When does IGNOU January 2027 admission start?</h3>
-<p>The schedule was not officially confirmed in the sources we found. One site expects forms from about 15 December 2026, and the previous cycle opened on 16 December 2025. Check IGNOU's official admission portal.</p>
+<p>Updated 28 December 2026: IGNOU fresh admission for the January 2027 session opened on 21 December 2026, and the last date is 15 February 2027, as reported from IGNOU's portals. Check the official portal for any change.</p>
 
 <h3>Can I still get admission after my university's last date?</h3>
 <p>Rarely and not safely. Some universities allow late admission with limited catch-up time, but you may miss orientation, early assessments or the batch. Apply early.</p>
@@ -109,4 +110,4 @@ coverImage: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=f
   <a href="/compare.html" style="display:inline-block;background:transparent;color:#1d4ed8;border:2px solid #1d4ed8;padding:0.65rem 1.45rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Compare Universities</a>
 </div>
 
-<p><em>Last updated: 4 December 2026. Admission dates, UGC-DEB notices and university deadlines change, and this article reflects the information we could find on its date. It is general information, not professional advice. Confirm every date and approval on the official UGC and UGC-DEB websites and your university's admission page before you pay.</em></p>
+<p><em>Last updated: 28 December 2026 (IGNOU dates updated; other dates as of 4 December 2026). Admission dates, UGC-DEB notices and university deadlines change, and this article reflects the information we could find on its date. It is general information, not professional advice. Confirm every date and approval on the official UGC and UGC-DEB websites and your university's admission page before you pay.</em></p>

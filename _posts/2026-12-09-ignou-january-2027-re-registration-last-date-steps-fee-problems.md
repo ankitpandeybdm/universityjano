@@ -9,6 +9,7 @@ author: "Team UniversityJano"
 readTime: "7 min read"
 coverImage: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
 ---
+<div style="background:#ecfdf5;border:1px solid #86efac;border-radius:10px;padding:1rem 1.25rem;margin:1rem 0 1.5rem;"><strong>Update, 28 December 2026:</strong> IGNOU has opened January 2027 <strong>fresh admission</strong> (from 21 December 2026, last date <strong>15 February 2027</strong>) and its re-registration closes on <strong>31 January 2027</strong>. Read the full guide: <a href="/blog/2026/12/28/ignou-january-2027-fresh-admission-last-date-15-february-how-to-apply-online-vs-odl/" style="color:#1d4ed8;font-weight:600;">IGNOU January 2027 fresh admission: last date, how to apply, ODL vs online</a>.</div>
 <p>If you are already an IGNOU student, the most important date on your calendar right now is the <strong>re-registration deadline for the January 2027 session</strong>. Re-registration is how you move on to your next semester or year without losing your place, and it is separate from fresh admission, exams and assignments. This guide, written on <strong>9 December 2026</strong>, explains the confirmed dates, who can use the portal, the exact steps, what to do when OTP or payment problems occur, and why you should not wait until the last week of January.</p>
 
 <h2>Quick Answer</h2>
