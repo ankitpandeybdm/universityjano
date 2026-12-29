@@ -2,10 +2,10 @@
 layout: post
 title: "IGNOU January 2027 Fresh Admission Is Open: Last Date 15 February 2027, How to Apply (Online vs ODL), Documents and Mistakes to Avoid"
 metaTitle: "IGNOU January 2027 Admission: Last Date 15 Feb, How to Apply"
-description: "IGNOU January 2027 fresh admission opened on 21 December 2026 and closes 15 February 2027. See ODL vs online mode, how to apply, documents, and when a private online university is better."
-excerpt: "IGNOU January 2027 fresh admission opened on 21 December 2026 and closes 15 February 2027. See ODL vs online mode, how to apply, documents, and when a private online university is better."
+description: "IGNOU January 2027 fresh admission is open till 15 February 2027. See ODL vs online mode, how to apply, documents and when a private university fits better."
+excerpt: "IGNOU January 2027 fresh admission is open till 15 February 2027. See ODL vs online mode, how to apply, documents and when a private university fits better."
 category: "Admissions"
-author: "Ankit Pandey"
+author: "Team UniversityJano"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
 ---

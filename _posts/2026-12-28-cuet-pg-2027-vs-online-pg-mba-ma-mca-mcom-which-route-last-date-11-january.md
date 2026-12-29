@@ -2,10 +2,10 @@
 layout: post
 title: "CUET PG 2027 vs Online PG: Should You Write the Exam or Take Direct Admission? (Last Date 11 January)"
 metaTitle: "CUET PG 2027 vs Online PG: Which Route? (Jan 11)"
-description: "CUET PG 2027 registration closes 11 January 2027. See key dates, who should write it, who can pick an online MBA, MCA, MA or MCom instead, and how to keep a backup."
-excerpt: "CUET PG 2027 registration closes 11 January 2027. See key dates, who should write it, who can pick an online MBA, MCA, MA or MCom instead, and how to keep a backup."
+description: "CUET PG 2027 closes 11 January 2027. See key dates, who should write it, who can choose an online MBA, MCA, MA or MCom instead, and how to keep a backup."
+excerpt: "CUET PG 2027 closes 11 January 2027. See key dates, who should write it, who can choose an online MBA, MCA, MA or MCom instead, and how to keep a backup."
 category: "Guide"
-author: "Ankit Pandey"
+author: "Team UniversityJano"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80"
 ---
