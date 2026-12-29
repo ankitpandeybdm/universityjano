@@ -4,7 +4,7 @@ title: "Online MBA vs Regular MBA in 2026: Which One is Actually Right for You?"
 metaTitle: "Online MBA vs Regular MBA 2026 — Full Comparison Guide for Indian Students"
 excerpt: "Choosing between an online and a regular MBA in 2026? Compare cost, flexibility, placements, and long-term value before you decide."
 category: "Online MBA"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80"
 ---

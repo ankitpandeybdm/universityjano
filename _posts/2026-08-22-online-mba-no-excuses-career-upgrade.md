@@ -4,7 +4,7 @@ title: "Why an Online MBA Is the \"No-Excuses\" Upgrade Your Career Needs"
 metaTitle: "Online MBA vs Traditional MBA: The No-Excuses Career Upgrade"
 excerpt: "A promotion needs skills, credibility and the right credentials. Here's how an online MBA lets you level up your career without pausing your life."
 category: "Online MBA"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "5 min read"
 coverImage: "https://images.unsplash.com/photo-1758270705518-b61b40527e76?auto=format&fit=crop&w=1200&q=80"
 ---

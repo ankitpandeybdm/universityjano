@@ -4,7 +4,7 @@ title: "Online MA in India (2026): Eligibility, Specialisations, Fees, Validity 
 metaTitle: "Online MA in India 2026: Eligibility, Fees & Career Scope"
 excerpt: "Thinking of an online MA? See eligibility, popular subjects, how fees really range, whether it is valid for jobs, UGC NET and UPSC, and how to pick a programme that suits your goal before you pay."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1200&q=80"
 ---

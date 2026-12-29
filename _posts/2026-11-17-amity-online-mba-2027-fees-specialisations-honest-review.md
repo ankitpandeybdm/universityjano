@@ -5,7 +5,7 @@ metaTitle: "Amity Online MBA 2027: Fees, Specialisations & Review"
 description: "Amity Online MBA shows ₹1.99 lakh, ₹2.07 lakh and ₹2.25 lakh on different pages. See why, plus dual MBA fees, eligibility, specialisations and what to verify."
 excerpt: "Amity Online MBA shows ₹1.99 lakh, ₹2.07 lakh and ₹2.25 lakh on different pages. See why, plus dual MBA fees, eligibility, specialisations and what to verify."
 category: "Review"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80"
 ---

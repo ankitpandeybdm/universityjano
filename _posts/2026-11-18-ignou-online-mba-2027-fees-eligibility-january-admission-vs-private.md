@@ -5,7 +5,7 @@ metaTitle: "IGNOU Online MBA 2027: Fees, Eligibility & Admission"
 description: "IGNOU Online MBA is reported at about ₹66,000 for four semesters. See eligibility, January 2027 admission status, online vs ODL and a fair comparison with private MBAs."
 excerpt: "IGNOU Online MBA is reported at about ₹66,000 for four semesters. See eligibility, January 2027 admission status, online vs ODL and a fair comparison with private MBAs."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80"
 ---

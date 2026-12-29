@@ -4,7 +4,7 @@ title: "Online Degree Admission 2027 Calendar: January & July Intake, Deadlines 
 metaTitle: "Online Degree Admission 2027: January & July Intake Calendar"
 excerpt: "When do online degree admissions open in 2027? See how the January-February and July-August intakes work, what UGC has announced so far, how last dates have behaved in past sessions, and a month-by-month plan for UG and PG."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1200&q=80"
 ---

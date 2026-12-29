@@ -5,7 +5,7 @@ metaTitle: "Online MBA in Finance 2027: Fees, Syllabus & Jobs"
 description: "Is an online MBA in Finance worth it in 2027? See fees from ₹67,000, eligibility, syllabus, job roles, CFA vs MBA and how to pick an approved university."
 excerpt: "Is an online MBA in Finance worth it in 2027? See fees from ₹67,000, eligibility, syllabus, job roles, CFA vs MBA and how to pick an approved university."
 category: "Online MBA"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80"
 ---

@@ -4,7 +4,7 @@ title: "Best Online MCA Programs in India for 2026 (Fees, Placements & Eligibili
 metaTitle: "Best Online MCA in India 2026 — Fees, Eligibility & Placement Guide"
 excerpt: "Comparing online MCA programmes for 2026? Here's what actually matters — approval status, curriculum, fee structure, and real placement outcomes."
 category: "Online MCA"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "7 min read"
 coverImage: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
 ---

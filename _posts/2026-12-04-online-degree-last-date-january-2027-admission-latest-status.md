@@ -5,7 +5,7 @@ metaTitle: "Online Degree Last Date Jan 2027: Latest Status (Dec 4)"
 description: "What is the last date for January 2027 online degree admission? See what is confirmed on 4 December 2026, last year's deadlines and a plan to apply in time."
 excerpt: "What is the last date for January 2027 online degree admission? See what is confirmed on 4 December 2026, last year's deadlines and a plan to apply in time."
 category: "News"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1200&q=80"
 ---

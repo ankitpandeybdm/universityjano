@@ -5,7 +5,7 @@ metaTitle: "Manipal Online MBA 2027: MUJ vs MAHE, Fees & Review"
 description: "Manipal Online MBA fee is quoted from ₹1.66 lakh to ₹1.8 lakh, and there are two Manipal universities. See MUJ vs MAHE, eligibility, specialisations and what to verify."
 excerpt: "Manipal Online MBA fee is quoted from ₹1.66 lakh to ₹1.8 lakh, and there are two Manipal universities. See MUJ vs MAHE, eligibility, specialisations and what to verify."
 category: "Review"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80"
 ---

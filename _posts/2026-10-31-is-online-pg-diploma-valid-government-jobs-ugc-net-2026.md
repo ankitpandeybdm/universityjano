@@ -4,7 +4,7 @@ title: "Is an Online PG Diploma Valid for Government Jobs and UGC NET? (2026 Gui
 metaTitle: "Is Online PG Diploma Valid? Government Jobs, UGC NET, Teaching & Abroad (2026)"
 excerpt: "Is an online PG diploma accepted for government jobs, UGC NET, teaching and study abroad? Here is what to verify in each case, and where the real risks are."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1516397281156-ca07cf9746fc?auto=format&fit=crop&w=1200&q=80"
 ---

@@ -5,7 +5,7 @@ metaTitle: "Agniveer After 4 Years: Online Degree"
 description: "First Agniveer batch is exiting. See online degree options in 2027, IGNOU credits, defence fee concessions, how to budget Seva Nidhi and scams to avoid."
 excerpt: "First Agniveer batch is exiting. See online degree options in 2027, IGNOU credits, defence fee concessions, how to budget Seva Nidhi and scams to avoid."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80"
 ---

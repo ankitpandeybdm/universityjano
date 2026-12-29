@@ -5,7 +5,7 @@ metaTitle: "LPU Online MBA 2027: Fees, Eligibility & Honest Review"
 description: "Thinking of LPU Online MBA for January 2027? See why published fees range from ₹1.3 lakh to ₹2 lakh, eligibility, specialisations, pros, cons and how to verify approval."
 excerpt: "Thinking of LPU Online MBA for January 2027? See why published fees range from ₹1.3 lakh to ₹2 lakh, eligibility, specialisations, pros, cons and how to verify approval."
 category: "Review"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1200&q=80"
 ---

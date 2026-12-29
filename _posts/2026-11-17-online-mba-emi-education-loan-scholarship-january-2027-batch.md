@@ -5,7 +5,7 @@ metaTitle: "Online MBA EMI vs Education Loan vs Scholarship 2027"
 description: "Paying for an online MBA in 2027? Compare 0% EMI, education loans and scholarships with a worked cost example, eligibility checks and red flags."
 excerpt: "Paying for an online MBA in 2027? Compare 0% EMI, education loans and scholarships with a worked cost example, eligibility checks and red flags."
 category: "Online MBA"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80"
 ---

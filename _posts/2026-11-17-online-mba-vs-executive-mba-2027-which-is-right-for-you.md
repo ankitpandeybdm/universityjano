@@ -5,7 +5,7 @@ metaTitle: "Online MBA vs Executive MBA 2027: Which Is Right?"
 description: "Online MBA or Executive MBA? Compare work experience rules, entrance exams, duration, fees from under ₹2 lakh to ₹15 lakh, validity and who should choose which."
 excerpt: "Online MBA or Executive MBA? Compare work experience rules, entrance exams, duration, fees from under ₹2 lakh to ₹15 lakh, validity and who should choose which."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
 ---

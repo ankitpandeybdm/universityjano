@@ -4,7 +4,7 @@ title: "MCA in AI & Data Science from LPU Online: Fees, Eligibility, Curriculum 
 metaTitle: "LPU Online MCA in AI & Data Science 2026 — Fees, Eligibility, Careers"
 excerpt: "A complete guide to LPU's Online MCA in Artificial Intelligence & Data Science — fees, eligibility, curriculum, and real career outcomes for 2026 admissions."
 category: "Online MCA"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1763568258244-9d5aa9c3ce45?auto=format&fit=crop&w=1200&q=80"
 ---

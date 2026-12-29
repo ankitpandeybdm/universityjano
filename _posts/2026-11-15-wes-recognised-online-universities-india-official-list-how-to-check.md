@@ -4,7 +4,7 @@ title: "WES-Recognised Online Universities from India (2026): Is There an Offici
 metaTitle: "WES-Recognised Online Universities India 2026: Official List?"
 excerpt: "Searching for WES-approved online universities in India? Here is the honest answer on whether an official list exists, what really decides WES acceptance, how the evaluation works, and 8 questions to ask any university that claims WES recognition."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80"
 ---

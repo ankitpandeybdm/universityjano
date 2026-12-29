@@ -5,7 +5,7 @@ metaTitle: "Online MBA in Marketing 2027: Fees, Syllabus & Careers"
 description: "Is an online MBA in marketing worth it in 2027? See fee ranges from ₹50,000 to ₹3.7 lakh, syllabus, digital marketing tracks, careers and the portfolio you need."
 excerpt: "Is an online MBA in marketing worth it in 2027? See fee ranges from ₹50,000 to ₹3.7 lakh, syllabus, digital marketing tracks, careers and the portfolio you need."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=80"
 ---

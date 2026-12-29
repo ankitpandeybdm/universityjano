@@ -6,7 +6,7 @@ excerpt: "Planning to join an online MBA in the January 2027 session? Here is th
 description: "Online MBA January 2027 admission guide: session timeline, UGC-DEB last date, DEB-ID, eligibility, documents, step-by-step process, fee table of 23 universities, EMI and common mistakes."
 categories: ["admissions"]
 tags: ["online MBA January 2027", "online MBA admission 2027", "UGC DEB last date", "DEB-ID", "online MBA fees", "0% EMI online MBA"]
-author: "UniversityJano Editorial Team"
+author: "Ankit Pandey"
 readTime: "10 min read"
 date: 2026-10-19
 coverImage: /images/blog/online-mba-january-2027-admission.jpg

@@ -4,7 +4,7 @@ title: "Online MBA Without Work Experience in India (2026): Can Freshers Do It? 
 metaTitle: "Online MBA Without Work Experience 2026: Freshers Eligibility & Guide"
 excerpt: "Can you do an online MBA with no work experience? Yes, in most cases. See eligibility, which programmes ask for experience, pros and cons for freshers, the best specialisations, and how to check validity before you pay."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1581093202218-980a6769202b?auto=format&fit=crop&w=1200&q=80"
 ---

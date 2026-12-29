@@ -5,7 +5,7 @@ metaTitle: "Online MBA for Women 2027: Career Break & Scholarships"
 description: "Restarting after a career break? See how an online MBA fits, women's scholarship offers to ask about, returnship alternatives, fees and what to verify first."
 excerpt: "Restarting after a career break? See how an online MBA fits, women's scholarship offers to ask about, returnship alternatives, fees and what to verify first."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80"
 ---

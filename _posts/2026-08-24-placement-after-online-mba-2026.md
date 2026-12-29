@@ -4,7 +4,7 @@ title: "Placement After Online MBA: Real Salary Hikes, Job Roles & Career Growth
 metaTitle: "Online MBA Placement 2026 — Salary Hike, Jobs & Career Growth Guide"
 excerpt: "What actually happens after an online MBA? Real 2026 salary hike data, top job roles, hiring sectors, and how to maximise your placement outcome."
 category: "Online MBA"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1758518730384-be3d205838e8?auto=format&fit=crop&w=1200&q=80"
 ---

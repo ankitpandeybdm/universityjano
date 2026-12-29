@@ -4,7 +4,7 @@ title: "Online PG Diploma in Digital Marketing (2026): Syllabus, Eligibility, Ca
 metaTitle: "Online PG Diploma in Digital Marketing 2026: Eligibility, Syllabus, Jobs, Validity & Fees"
 excerpt: "Planning an online PG diploma in digital marketing? Here is what you study, who can apply, the jobs it can lead to, how to check validity and how to choose a programme in 2026."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1758598497505-b5479091c1be?auto=format&fit=crop&w=1200&q=80"
 ---

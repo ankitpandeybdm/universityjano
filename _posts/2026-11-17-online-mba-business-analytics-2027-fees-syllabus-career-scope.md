@@ -5,7 +5,7 @@ metaTitle: "Online MBA in Business Analytics 2027: Fees & Scope"
 description: "Is an online MBA in business analytics worth it in 2027? See fee ranges, syllabus, the skills you must build yourself, realistic roles, and MBA vs MCA for data careers."
 excerpt: "Is an online MBA in business analytics worth it in 2027? See fee ranges, syllabus, the skills you must build yourself, realistic roles, and MBA vs MCA for data careers."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80"
 ---

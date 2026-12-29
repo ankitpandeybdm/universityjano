@@ -6,7 +6,7 @@ excerpt: "Compare Chandigarh University Online and Uttaranchal University Online
 description: "Compare Chandigarh University Online and Uttaranchal University Online on fees, NAAC grade, scholarships, and placements to decide which fits you."
 categories: [university-comparison]
 tags: [chandigarh university online, uttaranchal university online, online mba, online mca, online bba, ugc deb, naac a+, university comparison]
-author: Team UniversityJano
+author: "Ankit Pandey"
 readTime: "9 min read"
 date: 2026-08-29 10:00:00 +0530
 coverImage: /images/chandigarh-vs-uttaranchal-comparison.svg

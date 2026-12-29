@@ -4,7 +4,7 @@ title: "Online MBA vs Online MCA in India (2026): Which Actually Gives Better RO
 metaTitle: "Online MBA vs Online MCA India 2026 — Fees, Salary & Which to Choose"
 excerpt: "Both promise better pay and faster growth — but they suit very different profiles. Here's a numbers-first comparison to help you decide without the generic listicle fluff."
 category: "Course Comparison"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80"
 ---

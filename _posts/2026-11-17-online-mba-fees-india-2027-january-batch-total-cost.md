@@ -5,7 +5,7 @@ metaTitle: "Online MBA Fees in India 2027: Total Cost Compared"
 description: "Online MBA fees in India for January 2027 range from about ₹30,000 to ₹5 lakh. See real examples, hidden charges and a checklist to compare the total cost."
 excerpt: "Online MBA fees in India for January 2027 range from about ₹30,000 to ₹5 lakh. See real examples, hidden charges and a checklist to compare the total cost."
 category: "Online MBA"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80"
 ---

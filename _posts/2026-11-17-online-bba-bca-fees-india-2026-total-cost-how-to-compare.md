@@ -5,7 +5,7 @@ metaTitle: "Online BBA & BCA Fees 2027: Total Cost"
 description: "Online BBA and BCA fees range from about ₹55,000 to ₹2.5 lakh. See university-wise totals, hidden charges, EMI maths and how to compare the true cost."
 excerpt: "Online BBA and BCA fees range from about ₹55,000 to ₹2.5 lakh. See university-wise totals, hidden charges, EMI maths and how to compare the true cost."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80"
 ---

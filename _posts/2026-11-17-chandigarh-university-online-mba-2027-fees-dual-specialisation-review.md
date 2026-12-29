@@ -5,7 +5,7 @@ metaTitle: "Chandigarh University Online MBA 2027: Fees, Eligibility & Honest Re
 description: "Chandigarh University Online MBA for January 2027: ₹2,20,000 official fee, 26 specialisations, eligibility, EMI options, pros, cons and how to verify approval."
 excerpt: "Chandigarh University Online MBA for January 2027: ₹2,20,000 official fee, 26 specialisations, eligibility, EMI options, pros, cons and how to verify approval."
 category: "Review"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80"
 ---

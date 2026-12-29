@@ -4,7 +4,7 @@ title: "Is an Online Degree Valid for Government Jobs? Complete UPSC, SSC, Banki
 metaTitle: "Online Degree for Government Jobs 2026 — UPSC, SSC, Banking Checklist"
 excerpt: "Exam-by-exam breakdown of whether your online degree qualifies for UPSC, SSC, banking, PSU, defence and teaching jobs in India — plus how to verify approval before you pay."
 category: "UGC-DEB & Recognition"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1575380067530-f9011a5af3ec?auto=format&fit=crop&w=1200&q=80"
 ---

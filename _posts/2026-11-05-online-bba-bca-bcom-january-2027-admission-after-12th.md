@@ -4,7 +4,7 @@ title: "Online BBA, BCA & B.Com January 2027 Admission After 12th: Last Date, El
 metaTitle: "Online BBA, BCA, B.Com Jan 2027 Admission After 12th"
 excerpt: "Passed 12th and planning an online degree in the January 2027 batch? Here is what is confirmed about the last date, who is eligible for online BBA, BCA and B.Com, indicative fees, documents, DEB-ID steps and an 8-week plan to apply safely."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80"
 ---

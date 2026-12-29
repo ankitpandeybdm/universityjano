@@ -4,7 +4,7 @@ title: "Online PG Diploma Fees in India (2026): Why Prices Range from Under ₹1
 metaTitle: "Online PG Diploma Fees India 2026: What You Really Pay"
 excerpt: "Online PG diploma fees vary wildly. See why, what is included and what is not, how PG diplomas differ from PGDM and a master's degree, and a simple method to compare the true total cost before you enrol."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=1200&q=80"
 ---

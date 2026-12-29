@@ -5,7 +5,7 @@ metaTitle: "Online BBA in India 2027: Eligibility, Scope & Next Steps"
 description: "Online BBA after 12th in 2027: eligibility, specialisations, ₹26,400 to ₹2.4 lakh fee range, validity, jobs and the BBA to MBA path before you enrol."
 excerpt: "Online BBA after 12th in 2027: eligibility, specialisations, ₹26,400 to ₹2.4 lakh fee range, validity, jobs and the BBA to MBA path before you enrol."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
 ---

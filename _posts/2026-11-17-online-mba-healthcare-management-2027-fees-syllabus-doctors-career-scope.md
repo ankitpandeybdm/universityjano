@@ -5,7 +5,7 @@ metaTitle: "Online MBA in Healthcare Management 2027: Fees & Scope"
 description: "Online MBA in Healthcare Management is listed at ₹90,000 to ₹3.5 lakh. See syllabus, eligibility, who benefits, careers beyond hospitals and what it cannot do."
 excerpt: "Online MBA in Healthcare Management is listed at ₹90,000 to ₹3.5 lakh. See syllabus, eligibility, who benefits, careers beyond hospitals and what it cannot do."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80"
 ---

@@ -5,7 +5,7 @@ metaTitle: "NAAC 3.26 Rule for Online Degrees 2027: What A+ Means"
 description: "UGC lets universities with a NAAC score of 3.26+ or NIRF top-100 start online degrees. See what A+ means, online vs ODL thresholds, and how to verify before you enrol."
 excerpt: "UGC lets universities with a NAAC score of 3.26+ or NIRF top-100 start online degrees. See what A+ means, online vs ODL thresholds, and how to verify before you enrol."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1200&q=80"
 ---

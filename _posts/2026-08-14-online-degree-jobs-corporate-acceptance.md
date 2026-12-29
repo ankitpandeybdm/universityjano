@@ -4,7 +4,7 @@ title: "Do Employers Accept Online Degrees? Here's What HR Managers Actually Say
 metaTitle: "Are Online Degrees Accepted by Employers in India? (2026 HR Survey)"
 excerpt: "UGC-DEB approved online degrees are now treated at par with regular degrees by most Indian employers. Here's the real picture from hiring managers."
 category: "Career Tips"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "6 min read"
 coverImage: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80"
 ---

@@ -6,7 +6,7 @@ excerpt: "Confused between UGC entitled and UGC recognised? Here is the simple d
 description: "UGC entitled vs UGC recognised online degree explained in simple words: meaning, difference table, DEB-ID, programme-level check, red flags and a 5-minute verification method for 2026-27."
 categories: ["ugc-approval"]
 tags: ["UGC entitled vs recognised", "UGC DEB", "online degree validity", "DEB-ID", "online MBA", "UGC approved online degree"]
-author: "UniversityJano Editorial Team"
+author: "Ankit Pandey"
 readTime: "9 min read"
 date: 2026-10-19
 coverImage: /images/blog/ugc-entitled-vs-ugc-recognised-online-degree-2026.jpg

@@ -6,7 +6,7 @@ excerpt: "Compare UGC-DEB approved online Data Science degrees in India — real
 description: "Compare UGC-DEB approved online Data Science degrees in India — real fees, top universities, eligibility, curriculum, and honest salary expectations for 2026."
 categories: [data-science]
 tags: [online data science degree india, ugc deb approved data science, online msc data science fees, online data science course salary, best online data science university india, online bsc data science]
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 date: 2026-09-05 10:00:00 +0530
 coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&h=675&q=80"
@@ -146,4 +146,4 @@ UGC-DEB approval determines whether a university is legally entitled to deliver 
 
 An online Data Science degree can be one of the highest-ROI decisions you make in 2026 — but only if the university and program are genuinely UGC-DEB approved, and only if you go in with realistic salary expectations rather than a listicle's best-case number.
 
-[Verify UGC-DEB approval for free](https://universityjano.com/ugc-verifier.html), [compare Data Science programs across 25+ approved universities](https://universityjano.com/compare.html), and check your real numbers with our [EMI](https://universityjano.com/emi-calculator.html) and [ROI calculators](https://universityjano.com/roi-calculator.html) before you pay a single rupee. If you'd rather talk it through, our counsellors offer **100% free, no-obligation guidance** — message us on WhatsApp at <a href="https://wa.me/919599128500?text=Hi%2C%20I%20want%20free%20counselling%20for%20an%20online%20Data%20Science%20degree" target="_blank" rel="noopener">+91 95991 28500</a> or call <a href="tel:18008905266">1800-890-5266</a>.
+[Verify UGC-DEB approval for free](https://universityjano.com/ugc-verifier.html), [compare Data Science programs across 25+ approved universities](https://universityjano.com/compare.html), and check your real numbers with our [EMI](https://universityjano.com/emi-calculator.html) and [ROI calculators](https://universityjano.com/roi-calculator.html) before you pay a single rupee. If you'd rather talk it through, our counsellors offer **100% free, no-obligation guidance** — message us on WhatsApp at <a href="https://wa.me/919599128500?text=Hi%2C%20I%20want%20free%20counselling%20for%20an%20online%20Data%20Science%20degree" target="_blank" rel="noopener">+91 95991 28500</a> or call <a href="tel:+919599128500">9599128500</a>.

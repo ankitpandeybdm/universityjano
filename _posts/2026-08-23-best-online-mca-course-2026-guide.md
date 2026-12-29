@@ -4,7 +4,7 @@ title: "Best Online MCA Course: A Complete Guide to Choosing the Right Program i
 metaTitle: "Best Online MCA Course 2026 — How to Choose the Right Program"
 excerpt: "With dozens of online MCA programs available, here's how to evaluate accreditation, curriculum, projects, mentorship and career support to pick the right one."
 category: "Online MCA"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=1200&q=80"
 ---

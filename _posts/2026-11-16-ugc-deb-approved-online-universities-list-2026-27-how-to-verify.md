@@ -4,7 +4,7 @@ title: "UGC-DEB Approved Online Universities 2026-27: How to Read the Official L
 metaTitle: "UGC-DEB Approved Online Universities 2026-27: Verify in 5 Min"
 excerpt: "Looking for the UGC approved online university list? Here is where the official lists live, why copy-pasted lists go wrong, how recognised and entitled differ in practice, and a 5-step check you can run on any university before you pay."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=80"
 ---

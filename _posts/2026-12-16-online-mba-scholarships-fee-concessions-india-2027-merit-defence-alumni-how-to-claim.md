@@ -5,7 +5,7 @@ metaTitle: "Online MBA Scholarships India 2027: Who Gets What"
 description: "Online MBA scholarships in India for January 2027: merit, defence, alumni, disability and sports discounts of 5% to 100%, who qualifies and how to claim."
 excerpt: "Online MBA scholarships in India for January 2027: merit, defence, alumni, disability and sports discounts of 5% to 100%, who qualifies and how to claim."
 category: "Online MBA"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80"
 ---

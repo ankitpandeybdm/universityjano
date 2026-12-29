@@ -4,7 +4,7 @@ title: "UGC-DEB Approval Explained: How to Check if an Online Degree is Valid"
 metaTitle: "UGC-DEB Approval Explained — How to Verify an Online Degree in India"
 excerpt: "UGC-DEB approval is the single most important thing to verify before enrolling in any online degree. Here's exactly how to check it yourself."
 category: "UGC-DEB Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "5 min read"
 coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80"
 ---

@@ -5,7 +5,7 @@ metaTitle: "CUET PG 2027 vs Online PG: Which Route? (Jan 11)"
 description: "CUET PG 2027 registration closes 11 January 2027. See key dates, who should write it, who can pick an online MBA, MCA, MA or MCom instead, and how to keep a backup."
 excerpt: "CUET PG 2027 registration closes 11 January 2027. See key dates, who should write it, who can pick an online MBA, MCA, MA or MCom instead, and how to keep a backup."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80"
 ---

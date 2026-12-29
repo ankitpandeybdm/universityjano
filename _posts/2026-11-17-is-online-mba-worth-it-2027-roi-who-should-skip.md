@@ -5,7 +5,7 @@ metaTitle: "Is Online MBA Worth It in 2027? Honest ROI Guide"
 description: "Is an online MBA worth it in 2027? Use a simple payback formula, see who benefits and who should skip it, and which salary and placement claims to distrust."
 excerpt: "Is an online MBA worth it in 2027? Use a simple payback formula, see who benefits and who should skip it, and which salary and placement claims to distrust."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "https://images.unsplash.com/photo-1553729459-efe14ef6055d?auto=format&fit=crop&w=1200&q=80"
 ---

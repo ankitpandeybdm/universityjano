@@ -4,7 +4,7 @@ title: "Best Courses for Working Professionals in India (2026): Degrees, Diploma
 metaTitle: "Courses for Working Professionals in India 2026: Online MBA, WILP, PG Diploma, MCA & More"
 excerpt: "Looking for the right course while working? Compare online MBA, executive MBA, WILP, PG diploma, online degrees and skill programmes for working professionals in India, with eligibility, validity checks and a simple way to choose."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "11 min read"
 coverImage: "https://images.unsplash.com/photo-1581093202218-980a6769202b?auto=format&fit=crop&w=1200&q=80"
 ---

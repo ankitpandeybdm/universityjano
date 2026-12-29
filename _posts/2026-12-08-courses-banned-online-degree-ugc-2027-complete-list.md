@@ -5,7 +5,7 @@ metaTitle: "Courses Banned Online by UGC 2027: Complete List"
 description: "Which courses can you NOT do online in India? See UGC-DEB's complete prohibited list for 2027, what is still allowed, and how to avoid unapproved online degrees."
 excerpt: "Which courses can you NOT do online in India? See UGC-DEB's complete prohibited list for 2027, what is still allowed, and how to avoid unapproved online degrees."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=80"
 ---

@@ -5,7 +5,7 @@ metaTitle: "PhD After Online Degree: UGC Rules"
 description: "Can you do a PhD after an online MBA, MA or MCom? See UGC PhD Regulations 2022 marks, NET and entrance routes, part-time rules and what to keep ready."
 excerpt: "Can you do a PhD after an online MBA, MA or MCom? See UGC PhD Regulations 2022 marks, NET and entrance routes, part-time rules and what to keep ready."
 category: "UGC-DEB & Recognition"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80"
 ---

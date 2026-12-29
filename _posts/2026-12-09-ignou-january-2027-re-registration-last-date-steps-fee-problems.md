@@ -5,7 +5,7 @@ metaTitle: "IGNOU January 2027 Re-Registration: Last Date & Steps"
 description: "IGNOU January 2027 re-registration is open till 31 January 2027. See who can apply, the step-by-step process, fee, payment problems and what happens if you miss it."
 excerpt: "IGNOU January 2027 re-registration is open till 31 January 2027. See who can apply, the step-by-step process, fee, payment problems and what happens if you miss it."
 category: "News"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "7 min read"
 coverImage: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
 ---

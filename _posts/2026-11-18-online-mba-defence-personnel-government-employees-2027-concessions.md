@@ -5,7 +5,7 @@ metaTitle: "Online MBA for Defence & Govt Employees 2027: Concessions"
 description: "Defence personnel and government employees can often get 10% to 20% online MBA fee concessions. See who qualifies, documents, service rules and offers to ask about."
 excerpt: "Defence personnel and government employees can often get 10% to 20% online MBA fee concessions. See who qualifies, documents, service rules and offers to ask about."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=80"
 ---

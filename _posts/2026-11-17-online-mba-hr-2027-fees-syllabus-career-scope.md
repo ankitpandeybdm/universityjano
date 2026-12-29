@@ -5,7 +5,7 @@ metaTitle: "Online MBA in HR 2027: Fees, Syllabus & Career Scope"
 description: "Is an online MBA in HR worth it in 2027? See fee ranges, syllabus, eligibility, what jobs it really leads to, and what a fresher needs besides the degree."
 excerpt: "Is an online MBA in HR worth it in 2027? See fee ranges, syllabus, eligibility, what jobs it really leads to, and what a fresher needs besides the degree."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80"
 ---

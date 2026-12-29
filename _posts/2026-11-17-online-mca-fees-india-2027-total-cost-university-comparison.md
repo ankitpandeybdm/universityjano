@@ -5,7 +5,7 @@ metaTitle: "Online MCA Fees in India 2027: Total Cost & Comparison"
 description: "Online MCA fees range from about ₹15,000 to ₹3 lakh across sources. See university-wise published totals, what is extra, specialisation effects and how to compare."
 excerpt: "Online MCA fees range from about ₹15,000 to ₹3 lakh across sources. See university-wise published totals, what is extra, specialisation effects and how to compare."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80"
 ---

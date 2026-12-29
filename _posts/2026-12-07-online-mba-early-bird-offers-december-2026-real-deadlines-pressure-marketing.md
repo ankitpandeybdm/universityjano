@@ -5,7 +5,7 @@ metaTitle: "Online MBA Early-Bird Offers Dec 2026: Real or Pressure?"
 description: "Early-bird discounts, countdown timers and 'seats filled' banners are everywhere this December. Learn which online MBA offers are real and how to decide calmly."
 excerpt: "Early-bird discounts, countdown timers and 'seats filled' banners are everywhere this December. Learn which online MBA offers are real and how to decide calmly."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80"
 ---

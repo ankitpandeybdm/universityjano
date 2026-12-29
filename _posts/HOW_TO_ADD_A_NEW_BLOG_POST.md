@@ -19,7 +19,7 @@ title: "Your Post Title Here"
 metaTitle: "A slightly different, SEO-friendly title for Google (optional)"
 excerpt: "A 1-2 sentence summary. This also becomes the Google search snippet, so keep it under 160 characters."
 category: "Career Tips"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "5 min read"
 coverImage: "https://images.unsplash.com/photo-XXXXXXX?auto=format&fit=crop&w=1200&q=80"
 ---

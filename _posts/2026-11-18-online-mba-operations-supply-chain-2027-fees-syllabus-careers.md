@@ -5,7 +5,7 @@ metaTitle: "Online MBA in Operations & Supply Chain 2027: Fees"
 description: "Online MBA in Operations and Supply Chain is listed at ₹50,000 to ₹2.2 lakh. See syllabus, eligibility, careers, tools to learn and how to choose a programme."
 excerpt: "Online MBA in Operations and Supply Chain is listed at ₹50,000 to ₹2.2 lakh. See syllabus, eligibility, careers, tools to learn and how to choose a programme."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80"
 ---

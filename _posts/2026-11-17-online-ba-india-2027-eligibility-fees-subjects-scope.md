@@ -5,7 +5,7 @@ metaTitle: "Online BA in India 2027: Eligibility, Fees & Scope"
 description: "Joining an online BA in 2027? See eligibility after 12th, fee ranges from ₹9,000 to over ₹1 lakh, popular subjects, validity for UPSC and jobs, and how to choose."
 excerpt: "Joining an online BA in 2027? See eligibility after 12th, fee ranges from ₹9,000 to over ₹1 lakh, popular subjects, validity for UPSC and jobs, and how to choose."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80"
 ---

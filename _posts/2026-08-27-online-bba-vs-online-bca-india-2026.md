@@ -4,7 +4,7 @@ title: "Online BBA vs Online BCA in India (2026): Fees, Career Scope & 0% EMI Op
 metaTitle: "Online BBA vs Online BCA India 2026 — Fees, Universities & Career Scope"
 excerpt: "Just finished 12th grade or working and want a UG degree? Here's a straight, fee-and-career-first comparison of Online BBA and Online BCA to help you decide with confidence."
 category: "Course Comparison"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80"
 ---

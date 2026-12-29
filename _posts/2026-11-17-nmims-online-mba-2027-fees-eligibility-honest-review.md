@@ -5,7 +5,7 @@ metaTitle: "NMIMS Online MBA 2027: Fees, Eligibility, Review"
 description: "NMIMS online MBA 2027 review: fees from ₹1.96 lakh, eligibility, 8 specialisations, exam fees, last date and what to verify before you pay."
 excerpt: "NMIMS online MBA 2027 review: fees from ₹1.96 lakh, eligibility, 8 specialisations, exam fees, last date and what to verify before you pay."
 category: "Online MBA"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80"
 ---

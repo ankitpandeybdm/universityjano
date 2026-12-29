@@ -5,7 +5,7 @@ metaTitle: "How to Show an Online Degree on Resume & LinkedIn"
 description: "How to write an online degree on your resume and LinkedIn in India, what background checks verify, and how to answer interview questions honestly."
 excerpt: "How to write an online degree on your resume and LinkedIn in India, what background checks verify, and how to answer interview questions honestly."
 category: "Career Tips"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
 ---

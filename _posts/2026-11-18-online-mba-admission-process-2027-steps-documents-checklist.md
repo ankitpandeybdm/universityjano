@@ -5,7 +5,7 @@ metaTitle: "Online MBA Admission Process 2027: Steps & Documents"
 description: "Step-by-step online MBA admission in 2027: ABC ID, DEB-ID, approval check, documents, fee payment, verification and first class, with a printable checklist."
 excerpt: "Step-by-step online MBA admission in 2027: ABC ID, DEB-ID, approval check, documents, fee payment, verification and first class, with a printable checklist."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
 ---

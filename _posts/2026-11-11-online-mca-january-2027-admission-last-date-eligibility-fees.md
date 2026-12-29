@@ -4,7 +4,7 @@ title: "Online MCA January 2027 Admission: Last Date, Eligibility, Documents, Fe
 metaTitle: "Online MCA January 2027 Admission: Last Date, Eligibility & Fees"
 excerpt: "Planning an online MCA in the January 2027 session? See how the admission cycle works, who is eligible, documents needed, DEB-ID steps, fee checks and a week-by-week plan to apply without last-minute stress."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80"
 ---

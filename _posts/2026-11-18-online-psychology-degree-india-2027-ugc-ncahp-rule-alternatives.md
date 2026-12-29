@@ -5,7 +5,7 @@ metaTitle: "Online Psychology Degree India 2027: Allowed? UGC Rule"
 description: "UGC-DEB bars psychology and NCAHP allied health courses from online and ODL mode. See what changed, what it means for BA and MA applicants, and safer alternatives."
 excerpt: "UGC-DEB bars psychology and NCAHP allied health courses from online and ODL mode. See what changed, what it means for BA and MA applicants, and safer alternatives."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80"
 ---

@@ -4,7 +4,7 @@ title: "Best Online MBA Specialisations in India (2026): How to Choose the Right
 metaTitle: "Best Online MBA Specialisations 2026: How to Choose"
 excerpt: "Marketing, finance, HR, business analytics, operations, IT or healthcare? Compare the most popular online MBA specialisations in India, see who each one suits, and use a simple 5-question test to choose before you pay."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
 ---

@@ -6,7 +6,7 @@ excerpt: "Yes — a UGC-DEB approved online degree is legally valid for UPSC, SS
 description: "Yes — a UGC-DEB approved online degree is legally valid for UPSC, SSC, banking and state PSC jobs in India. Here's exactly how to confirm yours qualifies before you enrol."
 categories: [government-jobs]
 tags: [online degree government job, ugc deb approval, upsc eligibility online degree, ssc online degree validity, ibps online degree, online degree validity 2026]
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 date: 2026-09-04 10:00:00 +0530
 coverImage: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
@@ -104,4 +104,4 @@ Use our [free UGC-DEB Approval Checker](https://universityjano.com/ugc-verifier.
 
 An online degree can absolutely take you to a government job in India — but only when the university and your exact course carry valid UGC-DEB entitlement for the year you enrol. Don't take an admissions counsellor's word for it and don't assume last year's approval still applies.
 
-[Check your university and course's UGC-DEB approval for free](https://universityjano.com/ugc-verifier.html), [compare fees and NAAC grades across 25+ approved universities](https://universityjano.com/compare.html), and if you'd rather talk it through with someone, our counsellors offer **100% free, no-obligation guidance** — message us on WhatsApp at <a href="https://wa.me/919599128500?text=Hi%2C%20I%20want%20free%20counselling%20for%20an%20online%20degree%20for%20government%20job%20eligibility" target="_blank" rel="noopener">+91 95991 28500</a> or call our helpline at <a href="tel:18008905266">1800-890-5266</a> before you pay any admission fee.
+[Check your university and course's UGC-DEB approval for free](https://universityjano.com/ugc-verifier.html), [compare fees and NAAC grades across 25+ approved universities](https://universityjano.com/compare.html), and if you'd rather talk it through with someone, our counsellors offer **100% free, no-obligation guidance** — message us on WhatsApp at <a href="https://wa.me/919599128500?text=Hi%2C%20I%20want%20free%20counselling%20for%20an%20online%20degree%20for%20government%20job%20eligibility" target="_blank" rel="noopener">+91 95991 28500</a> or call our helpline at <a href="tel:+919599128500">9599128500</a> before you pay any admission fee.

@@ -4,7 +4,7 @@ title: "How 0% EMI Works for Online Degrees: A Complete Student Guide"
 metaTitle: "0% EMI for Online Degrees Explained — Eligibility, Process & Hidden Costs"
 excerpt: "No-cost EMI can make an online MBA or MCA fit almost any budget. Here's exactly how it works, who qualifies, and what to check before signing up."
 category: "Fees & EMI"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "5 min read"
 coverImage: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80"
 ---

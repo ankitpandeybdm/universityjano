@@ -5,7 +5,7 @@ metaTitle: "Online MBA in Sustainability 2027: TERI SAS Fees & Review"
 description: "TERI SAS has launched an online MBA in Sustainability Management for January 2027 at ₹13.35 lakh. See eligibility, curriculum, ESG careers and who should apply."
 excerpt: "TERI SAS has launched an online MBA in Sustainability Management for January 2027 at ₹13.35 lakh. See eligibility, curriculum, ESG careers and who should apply."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1200&q=80"
 ---

@@ -4,7 +4,7 @@ title: "Can You Appear for UGC NET With an Online Master's Degree? 2026 Eligibil
 metaTitle: "UGC NET Eligibility With Online Degree 2026 — Complete Rules & Checklist"
 excerpt: "Wondering if your online MA, MBA, MCom or MCA lets you sit for UGC NET? Here's the exact eligibility rule, the one approval that decides it, and how to verify before you apply."
 category: "UGC-DEB & Recognition"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80"
 ---

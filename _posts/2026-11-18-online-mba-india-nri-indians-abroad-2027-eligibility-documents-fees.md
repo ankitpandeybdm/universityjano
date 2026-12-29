@@ -5,7 +5,7 @@ metaTitle: "Online MBA in India for NRIs 2027: Eligibility & Fees"
 description: "Living abroad and want an Indian online MBA? See who can enrol, likely documents, USD fee options, exam and DEB-ID questions, and recognition abroad."
 excerpt: "Living abroad and want an Indian online MBA? See who can enrol, likely documents, USD fee options, exam and DEB-ID questions, and recognition abroad."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80"
 ---

@@ -5,7 +5,7 @@ metaTitle: "Online MBA for Engineers 2027: Worth It After B.Tech?"
 description: "Should a B.Tech or BE graduate do an online MBA in 2027? See eligibility, best specialisations, MBA vs M.Tech vs MCA, timing, costs and mistakes to avoid."
 excerpt: "Should a B.Tech or BE graduate do an online MBA in 2027? See eligibility, best specialisations, MBA vs M.Tech vs MCA, timing, costs and mistakes to avoid."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1200&q=80"
 ---

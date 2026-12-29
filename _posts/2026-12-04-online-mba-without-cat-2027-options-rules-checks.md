@@ -5,7 +5,7 @@ metaTitle: "Online MBA Without CAT 2027: Options, Rules & Checks"
 description: "Can you do an MBA without CAT in 2027? See which online and distance MBAs admit without an entrance test, IGNOU and DU examples, UGC-DEB rules and checks."
 excerpt: "Can you do an MBA without CAT in 2027? See which online and distance MBAs admit without an entrance test, IGNOU and DU examples, UGC-DEB rules and checks."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=1200&q=80"
 ---

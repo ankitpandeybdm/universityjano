@@ -6,7 +6,7 @@ categories: [online-mba, university-comparison]
 tags: [cheapest online mba india, online mba under 1 lakh, ugc deb approved online mba, affordable online mba india, online mba 0% emi]
 description: "Compare the cheapest UGC-DEB approved online MBA programs in India for 2026 — real fees, NAAC grades, 0% EMI options and placement data. Free expert counselling on UniversityJano."
 permalink: /blog/cheapest-online-mba-in-india-2026/
-author: UniversityJano.com
+author: "Ankit Pandey"
 image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80"
 published: true
 sitemap: true

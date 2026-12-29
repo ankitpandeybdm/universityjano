@@ -5,7 +5,7 @@ metaTitle: "Online B.Com in India 2027: Fees, Eligibility & CA/CS Path"
 description: "Planning an online B.Com for 2027? See eligibility, why published fees range from ₹36,000 to ₹3 lakh+, specialisations, and how it works alongside CA, CS and CMA."
 excerpt: "Planning an online B.Com for 2027? See eligibility, why published fees range from ₹36,000 to ₹3 lakh+, specialisations, and how it works alongside CA, CS and CMA."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1200&q=80"
 ---

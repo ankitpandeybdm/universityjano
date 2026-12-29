@@ -4,7 +4,7 @@ title: "Online M.Com in India (2026): Eligibility, Fees, Specialisations, Career
 metaTitle: "Online M.Com in India 2026: Eligibility, Fees & Career Scope"
 excerpt: "Thinking of an online M.Com? See who is eligible, how fees really differ, which specialisations exist, what jobs and further study it opens, and how it compares with MBA Finance, CA, CS and CMA before you enrol."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "11 min read"
 coverImage: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80"
 ---

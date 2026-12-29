@@ -5,7 +5,7 @@ metaTitle: "UGC Franchise Warning: Degree Safe?"
 description: "UGC says online programmes run through EdTech franchise tie-ups are not permitted. See what it means, the red flags in ads and a 7-step check before you pay."
 excerpt: "UGC says online programmes run through EdTech franchise tie-ups are not permitted. See what it means, the red flags in ads and a 7-step check before you pay."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80"
 ---

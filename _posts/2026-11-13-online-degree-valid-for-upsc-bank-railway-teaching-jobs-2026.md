@@ -4,7 +4,7 @@ title: "Is an Online Degree Valid for UPSC, Bank, Railway & Teaching Jobs? (2026
 metaTitle: "Is Online Degree Valid for UPSC, Bank, Railway Jobs? 2026"
 excerpt: "Exam-by-exam answer: can you use an online degree for UPSC, IBPS and SBI bank jobs, RRB railway exams and teaching? See the rule, the exceptions, the programmes that are not allowed online, and a pre-enrolment checklist."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "11 min read"
 coverImage: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80"
 ---
