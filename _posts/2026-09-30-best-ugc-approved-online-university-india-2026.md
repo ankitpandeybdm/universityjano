@@ -4,7 +4,7 @@ title: "Best UGC Approved Online University in India (2026): How to Choose and V
 metaTitle: "Best UGC Approved Online University in India 2026: How to Verify"
 excerpt: "What UGC approved really means for an online degree, how to check a university on the DEB portal, the red flags to avoid, and how to shortlist safely in 2026."
 category: "Online Degrees"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "7 min read"
 coverImage: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80"
 ---

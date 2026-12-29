@@ -4,7 +4,7 @@ title: "Online MBA January 2027 Admission: Last Date, Fees, Eligibility & How to
 metaTitle: "Online MBA January 2027 Admission: Dates, Fees, Eligibility | UniversityJano"
 excerpt: "Planning to join an online MBA in the January 2027 session? Here is the simple timeline, documents, eligibility, official fees of 23 UGC-DEB universities and the checks to do before you pay."
 category: "Online Degrees"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "REPLACE_WITH_COVER_IMAGE_URL"
 ---

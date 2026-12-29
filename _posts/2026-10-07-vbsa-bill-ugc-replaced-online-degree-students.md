@@ -4,7 +4,7 @@ title: "Will UGC Be Replaced? What the VBSA Bill Means for Online Degree Student
 metaTitle: "VBSA Bill vs UGC: What Changes for Online & ODL Degree Students? (2026 Update)"
 excerpt: "The Viksit Bharat Shiksha Adhishthan Bill proposes to replace UGC, AICTE and NCTE with one regulator. Here is where the Bill stands in October 2026 and what online degree students should do right now."
 category: "UGC News"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "6 min read"
 coverImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80"
 ---

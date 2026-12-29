@@ -6,7 +6,7 @@ excerpt: "Online degree enrollments in India have crossed 50 million. Here's wha
 description: "A data-backed look at whether Indian and global employers accept online degrees in 2026, what actually influences hiring decisions, and how to protect your degree's value."
 categories: [online-education]
 tags: [online education, online degree, UGC-DEB approved university, online MBA, online MCA, employer acceptance]
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 date: 2026-09-10 11:00:00 +0530
 coverImage: "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=1200&q=80"
@@ -99,4 +99,4 @@ Not in itself. Recruiters increasingly focus on demonstrated skills, project wor
 
 The employer-acceptance question that used to dominate every online-degree decision has mostly been answered — data from 2025–26 shows the large majority of employers now treat properly accredited online degrees as equivalent to on-campus ones. What hasn't changed is that the accreditation has to be real, current, and specific to your program and session. Do that one check, choose a university with a genuine placement track record, and the "will this actually count" worry mostly disappears.
 
-Ready to shortlist your options? [Compare UGC-DEB approved universities](https://universityjano.com/compare.html) by fees, NAAC grade and placements, or talk to our counsellors for **100% free, no-obligation guidance** — message us on [WhatsApp](https://wa.me/919599128500?text=Hi%2C%20I%20want%20free%20counselling%20on%20online%20degrees) or call **1800-890-5266**.
+Ready to shortlist your options? [Compare UGC-DEB approved universities](https://universityjano.com/compare.html) by fees, NAAC grade and placements, or talk to our counsellors for **100% free, no-obligation guidance** — message us on [WhatsApp](https://wa.me/919599128500?text=Hi%2C%20I%20want%20free%20counselling%20on%20online%20degrees) or call **9599128500**.

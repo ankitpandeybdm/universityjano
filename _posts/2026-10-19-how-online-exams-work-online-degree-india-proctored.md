@@ -4,7 +4,7 @@ title: "How Online Exams Work for Online Degrees in India (2026): Proctoring, Ru
 metaTitle: "How Online Degree Exams Work in India 2026: Proctored Exams, Rules & Tips (Jan 2027 Batch)"
 excerpt: "Can you really take your online degree exams from home? Here is how proctored online exams work in India, how exam formats differ across universities, what to ask before you pay, and how to prepare if you are joining the January 2027 batch."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1758611971587-ddc6656822d9?auto=format&fit=crop&w=1200&q=80"
 ---

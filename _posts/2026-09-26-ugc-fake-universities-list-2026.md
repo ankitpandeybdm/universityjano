@@ -4,7 +4,7 @@ title: "UGC Released a New Fake Universities List for 2026 — Here's Exactly Ho
 metaTitle: "UGC Fake Universities List 2026 — How to Verify Before You Enrol"
 excerpt: "UGC flagged 32 fake universities in its February 2026 list — up 52% from 2025. Here's how these institutions operate, what happens if you enrol by mistake, and how to actually verify before you pay."
 category: "Online Degrees"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: "https://images.unsplash.com/photo-1638636241638-aef5120c5153?auto=format&fit=crop&w=1200&q=80"
 ---
@@ -116,6 +116,6 @@ coverImage: "https://images.unsplash.com/photo-1638636241638-aef5120c5153?auto=f
 <div class="cta-box" style="background:#f1f5f9;border-radius:12px;padding:1.75rem;margin-top:2.5rem;text-align:center;">
   <p style="font-weight:700;color:#0b1b3d;margin-bottom:0.5rem;font-size:1.1rem;">Not sure how to verify a specific university you're considering?</p>
   <p style="color:#334155;margin-bottom:1.25rem;">Get a free, honest verification and comparison from our counselling team — no pressure, just clarity.</p>
-  <a href="tel:18008905266" style="display:inline-block;background:#1d4ed8;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Call 1800-890-5266</a>
+  <a href="tel:+919599128500" style="display:inline-block;background:#1d4ed8;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Call 9599128500</a>
   <a href="https://wa.me/919599128500" style="display:inline-block;background:#25D366;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">💬 Chat on WhatsApp</a>
 </div>

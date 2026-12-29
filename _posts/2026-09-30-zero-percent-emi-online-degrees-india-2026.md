@@ -4,7 +4,7 @@ title: "0% EMI Online Degrees in India (2026): Which Universities Offer No-Cost 
 metaTitle: "0% EMI Online Degrees in India 2026: No-Cost EMI Explained"
 excerpt: "Which online universities advertise zero-cost EMI, what 0% really means, and the questions to ask before you sign, including why paying upfront can sometimes be cheaper."
 category: "Online Degrees"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "7 min read"
 coverImage: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
 ---

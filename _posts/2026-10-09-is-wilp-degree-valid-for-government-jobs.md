@@ -4,7 +4,7 @@ title: "Is a WILP Degree Valid for Government Jobs? What UGC Rules and Recruiter
 metaTitle: "Is WILP Valid for Government Jobs in India? UGC Rules, BITS Pilani & What to Check (2026)"
 excerpt: "A WILP degree from a UGC-recognised university can meet the basic degree requirement for many government posts, but each recruitment notification decides. Here is how to check before you enrol."
 category: "Online Degrees"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "7 min read"
 coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80"
 ---

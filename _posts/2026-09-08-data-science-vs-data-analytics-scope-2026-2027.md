@@ -6,7 +6,7 @@ excerpt: "Confused between data science and data analytics? Here's the real diff
 description: "Data science vs data analytics explained simply, plus India's data science job scope for 2026 and 2027, and how to choose between an online MCA or MBA in Data Science."
 categories: [data-science]
 tags: [data science, online degree in data science, online mca in data science, online mba in data science, data analytics, data science scope 2026]
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 date: 2026-09-08 10:00:00 +0530
 coverImage: "https://images.unsplash.com/photo-XXXXXXX?auto=format&fit=crop&w=1200&q=80"
@@ -153,4 +153,4 @@ Use our [free UGC-DEB Approval Checker](https://universityjano.com/ugc-verifier.
 
 Data analytics and data science aren't competing fields — they're two points on the same career path, and where you start depends on how much time you have and where you want to end up. If you want the fastest route into a data-driven role, start with analytics fundamentals. If you're ready to invest in a deeper technical or leadership path, an online MCA or MBA in Data Science — from a genuinely UGC-DEB approved university — is a realistic way to make that move without pausing your career.
 
-[Compare UGC-DEB approved online MCA and MBA programs](https://universityjano.com/compare.html) across fees, NAAC grade, and placements, or explore the [full university directory](https://universityjano.com/universities/). If you'd rather talk it through, our counsellors offer **100% free, no-obligation guidance** — message us on [WhatsApp](https://wa.me/919599128500?text=Hi%2C%20I%20want%20free%20counselling%20on%20Data%20Science%20degrees) or call **1800-890-5266**.
+[Compare UGC-DEB approved online MCA and MBA programs](https://universityjano.com/compare.html) across fees, NAAC grade, and placements, or explore the [full university directory](https://universityjano.com/universities/). If you'd rather talk it through, our counsellors offer **100% free, no-obligation guidance** — message us on [WhatsApp](https://wa.me/919599128500?text=Hi%2C%20I%20want%20free%20counselling%20on%20Data%20Science%20degrees) or call **9599128500**.

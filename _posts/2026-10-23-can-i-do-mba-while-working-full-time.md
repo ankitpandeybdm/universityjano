@@ -4,7 +4,7 @@ title: "Can I Do an MBA While Working Full Time? Weekly Hours, Schedule & Online
 metaTitle: "Can I Do MBA While Working Full Time? Weekly Hours, Weekend Options & WILP Compared"
 excerpt: "Yes, you can do an MBA while working full time. Here is the real weekly time commitment, a sample 9-to-6 schedule, what to look for in a weekend online degree, and how an online MBA differs from WILP."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: ""
 ---

@@ -4,7 +4,7 @@ title: "Online MBA vs Traditional MBA in India (2026): Fees, Value, Recognition 
 metaTitle: "Online MBA vs Traditional MBA India 2026: Fees, Recognition, Placements Compared"
 excerpt: "Online or full-time MBA? Compare cost, admission, recognition, placements and networking, and find out which one suits a working professional, a fresher or a career switcher."
 category: "Online MBA"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80"
 ---

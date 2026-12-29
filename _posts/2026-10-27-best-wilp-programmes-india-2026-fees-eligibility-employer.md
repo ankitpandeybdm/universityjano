@@ -4,7 +4,7 @@ title: "Best WILP Programmes in India (2026): Fees, Eligibility and Employer Req
 metaTitle: "Best WILP Programmes in India 2026: BITS Pilani WILP Courses, Fees, Eligibility & Employer Rules"
 excerpt: "A practical guide to Work Integrated Learning Programmes in India: which programmes exist, who can apply, what the employer must do, reported fees, and how to choose the right one for your career."
 category: "WILP Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1766074903112-79661da9ab45?auto=format&fit=crop&w=1200&q=80"
 ---

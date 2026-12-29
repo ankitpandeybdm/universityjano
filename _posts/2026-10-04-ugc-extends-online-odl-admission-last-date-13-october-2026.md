@@ -4,7 +4,7 @@ title: "UGC Extends Last Date for Online & ODL Admissions to 13 October 2026: Wh
 metaTitle: "UGC Online & ODL Admission Last Date 13 October 2026 — Checklist Before You Apply"
 excerpt: "UGC has pushed the last date for online and distance admissions (August 2026 session) from 15 September to 13 October 2026. Here is what it means, who it covers, and the checks to complete before the deadline."
 category: "UGC News"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "5 min read"
 coverImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80"
 ---

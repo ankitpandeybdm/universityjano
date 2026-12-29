@@ -4,7 +4,7 @@ title: "January 2027 Online Degree Admission: Should You Join Now or Wait? Timel
 metaTitle: "January 2027 Online Degree Admission: Timeline, Checklist & Should You Wait?"
 excerpt: "The August 2026 admission window has closed. If you are planning an online MBA, MCA, BBA or BCA, here is how to prepare for the January 2027 batch: what is confirmed, what is still pending, a month-by-month plan and the mistakes to avoid."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1558478551-16a013a18bd8?auto=format&fit=crop&w=1200&q=80"
 ---

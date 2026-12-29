@@ -4,7 +4,7 @@ title: "Online PG Diploma Courses in India 2026-2027: Eligibility, Validity, Fee
 metaTitle: "Online PG Diploma Courses in India 2026: Eligibility, UGC Validity, Fees & Top Fields"
 excerpt: "Thinking of an online PG diploma? Here is how it differs from a master's degree, whether it is valid, who can apply, the most popular fields, what it costs and a 7-point checklist before you enrol."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "10 min read"
 coverImage: ""
 ---

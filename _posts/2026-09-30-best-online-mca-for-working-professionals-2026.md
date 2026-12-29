@@ -4,7 +4,7 @@ title: "Best Online MCA for Working Professionals in India (2026): Fees, Eligibi
 metaTitle: "Best Online MCA for Working Professionals 2026: Fees & Universities"
 excerpt: "How to choose an online MCA while working full time: fees, eligibility, NAAC grade and format compared across UGC-DEB approved universities, with honest trade-offs."
 category: "Online Degrees"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "7 min read"
 coverImage: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
 ---

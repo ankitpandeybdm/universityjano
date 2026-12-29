@@ -4,7 +4,7 @@ title: "UGC Allows One-Year PG Programmes in Online & ODL Mode: Eligibility, Rul
 metaTitle: "UGC One-Year PG in Online & ODL Mode 2026 — Eligibility, Rules, Who Can Apply"
 excerpt: "UGC has cleared one-year postgraduate programmes in online and distance mode under NEP 2020. Here is who is eligible, which universities can offer it, and what to check before you apply."
 category: "UGC News"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "6 min read"
 coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80"
 ---

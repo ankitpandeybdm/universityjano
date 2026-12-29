@@ -1,4 +1,5 @@
 ---
+author: "Ankit Pandey"
 layout: post
 title: "UGC Opens Fresh Recognition for Online & Distance Degrees (Jan 2027): What Students Must Check Before Admission"
 date: 2026-10-03

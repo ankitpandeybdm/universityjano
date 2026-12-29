@@ -4,7 +4,7 @@ title: "Best Online MBA in India (2026): UGC-DEB Approved Programmes Compared by
 metaTitle: "Best Online MBA in India 2026: Fees, NAAC & Top Universities"
 excerpt: "A practical comparison of the best online MBA programmes in India for 2026: fees, NAAC grade, EMI options and who each programme actually suits, with the weak points included."
 category: "Online Degrees"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80"
 ---

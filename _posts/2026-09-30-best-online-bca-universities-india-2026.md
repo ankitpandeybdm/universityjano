@@ -4,7 +4,7 @@ title: "Best Online BCA Universities in India (2026): Fees, NAAC & How to Choose
 metaTitle: "Best Online BCA Universities in India 2026: Fees & Comparison"
 excerpt: "Compare online BCA fees, NAAC grades and curriculum depth across UGC-DEB approved universities, and use a simple checklist to avoid paying for a programme that does not deliver."
 category: "Online Degrees"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "6 min read"
 coverImage: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
 ---

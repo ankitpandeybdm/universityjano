@@ -4,7 +4,7 @@ title: "Online Degree vs Distance Learning (ODL) in India 2026: Real Difference,
 metaTitle: "Online Degree vs Distance Learning (ODL) in India 2026: Difference & Which Is Better"
 excerpt: "Online degree or distance learning? Both are governed by UGC-DEB, but they are not the same. Here is the real difference in classes, exams, university eligibility and validity, and how to pick the right one."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
 ---

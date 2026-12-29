@@ -4,7 +4,7 @@ title: "WILP vs Online MBA vs Regular MBA in India (2026): Which One Should You 
 metaTitle: "WILP vs Online MBA vs Regular MBA 2026: Differences, Fees, Eligibility & Which to Choose"
 excerpt: "Working professionals often get confused between a WILP MBA, an online MBA and a regular MBA. Here is how they differ on eligibility, format, fees, recognition and career fit, with a simple way to decide."
 category: "MBA Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1758876203754-1bc9d3ed514c?auto=format&fit=crop&w=1200&q=80"
 ---

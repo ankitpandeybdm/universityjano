@@ -6,7 +6,7 @@ excerpt: "Planning to study, work or immigrate abroad with an online degree from
 description: "Planning to study, work or immigrate abroad with an online degree from India? Here's exactly how WES evaluation works, which degrees qualify, and how to avoid rejection."
 categories: [study-abroad]
 tags: [wes evaluation online degree india, wes recognized online university, online degree canada immigration, wes evaluation 2026, ugc deb wes recognition, online degree valid abroad]
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 date: 2026-09-07 10:00:00 +0530
 coverImage: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&h=675&q=80"
@@ -98,4 +98,4 @@ Use our [free UGC-DEB Approval Checker](https://universityjano.com/ugc-verifier.
 
 Whether you're eyeing a Canada Express Entry application, a master's abroad, or an international job offer, the foundation is the same: start with a genuinely UGC-DEB approved online degree, and treat WES evaluation as a separate step you initiate only when your specific plans call for it.
 
-[Verify your university's UGC-DEB approval for free](https://universityjano.com/ugc-verifier.html), [compare UGC-DEB approved universities](https://universityjano.com/compare.html) before you enrol, and if you'd like to talk through your specific study-abroad or immigration timeline, our counsellors offer **100% free, no-obligation guidance** — message us on WhatsApp at <a href="https://wa.me/919599128500?text=Hi%2C%20I%20want%20free%20counselling%20on%20WES%20evaluation%20for%20my%20online%20degree" target="_blank" rel="noopener">+91 95991 28500</a> or call <a href="tel:18008905266">1800-890-5266</a>.
+[Verify your university's UGC-DEB approval for free](https://universityjano.com/ugc-verifier.html), [compare UGC-DEB approved universities](https://universityjano.com/compare.html) before you enrol, and if you'd like to talk through your specific study-abroad or immigration timeline, our counsellors offer **100% free, no-obligation guidance** — message us on WhatsApp at <a href="https://wa.me/919599128500?text=Hi%2C%20I%20want%20free%20counselling%20on%20WES%20evaluation%20for%20my%20online%20degree" target="_blank" rel="noopener">+91 95991 28500</a> or call <a href="tel:+919599128500">9599128500</a>.

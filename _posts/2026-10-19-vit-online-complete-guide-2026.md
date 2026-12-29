@@ -4,7 +4,7 @@ title: "VIT Online (VITOL): Complete Guide to MBA, MCA & M.Sc Data Science Fees,
 metaTitle: "VIT Online 2026: MBA, MCA, M.Sc Data Science Fees, Eligibility & Jan 2027 Admission"
 excerpt: "A complete guide to Vellore Institute of Technology's online programmes: MBA, MCA and M.Sc Data Science, reported fees, eligibility, approval status, who it suits, and what to confirm before you plan for the January 2027 batch."
 category: "Online Degrees"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1763568258458-ef825ca23fdd?auto=format&fit=crop&w=1200&q=80"
 ---

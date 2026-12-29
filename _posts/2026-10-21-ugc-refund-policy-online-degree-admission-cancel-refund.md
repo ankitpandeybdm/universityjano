@@ -4,7 +4,7 @@ title: "UGC Refund Policy for Online Degrees: How Much Fee Can You Get Back If Y
 metaTitle: "UGC Fee Refund Policy for Online Degree Admission 2026: Refund Slabs, Dates & How to Claim"
 excerpt: "Changed your mind after paying the fee? UGC's refund slabs run from 100% down to nothing, based on the university's last date of admission. Here are the rules, the exact dates for the August 2026 session, and what to do before you pay for the January 2027 batch."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1729569735836-a37369b3438f?auto=format&fit=crop&w=1200&q=80"
 ---

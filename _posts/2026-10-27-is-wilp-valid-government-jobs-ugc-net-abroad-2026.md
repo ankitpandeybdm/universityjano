@@ -4,7 +4,7 @@ title: "Is a WILP Degree Valid for Government Jobs, UGC NET and Abroad? (2026 Gu
 metaTitle: "Is WILP Degree Valid? Government Jobs, UGC NET & Abroad Explained (2026)"
 excerpt: "Is a Work Integrated Learning Programme degree accepted for government jobs, UGC NET and study or work abroad? Here is what to verify in each case, and where the real risks are."
 category: "Validity"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=1200&q=80"
 ---

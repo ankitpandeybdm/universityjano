@@ -4,7 +4,7 @@ title: "Manipal University Jaipur Online MBA vs LPU Online MBA: Which Should You
 metaTitle: "MUJ vs LPU Online MBA 2026 — Fees, NAAC Grade & Specializations Compared"
 excerpt: "Comparing Manipal University Jaipur's Online MBA and LPU's Online MBA on real fees, NAAC grade, specializations and placement support for 2026 admissions."
 category: "Online MBA"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80"
 ---
@@ -89,6 +89,6 @@ coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=f
 <div class="cta-box" style="background:#f1f5f9;border-radius:12px;padding:1.75rem;margin-top:2.5rem;text-align:center;">
   <p style="font-weight:700;color:#0b1b3d;margin-bottom:0.5rem;font-size:1.1rem;">Still deciding between MUJ, LPU, or another university?</p>
   <p style="color:#334155;margin-bottom:1.25rem;">Get a free, honest comparison from our counselling team — no pressure, just clarity.</p>
-  <a href="tel:18008905266" style="display:inline-block;background:#1d4ed8;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Get Free Counselling</a>
+  <a href="tel:+919599128500" style="display:inline-block;background:#1d4ed8;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Get Free Counselling</a>
   <a href="https://wa.me/919599128500" style="display:inline-block;background:#25D366;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">💬 Chat on WhatsApp</a>
 </div>

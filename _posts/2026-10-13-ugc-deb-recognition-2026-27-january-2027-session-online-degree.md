@@ -4,7 +4,7 @@ title: "UGC-DEB Recognition 2026-27: What Online Degree Students Must Check Befo
 metaTitle: "UGC-DEB Recognition 2026-27: Check This Before Online Degree Admission (Jan 2027)"
 excerpt: "UGC has invited applications for ODL and online programme recognition for 2026-27. Here is what it means for the January 2027 session and how to verify your university and course before paying any fee."
 category: "UGC Updates"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "7 min read"
 coverImage: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
 ---

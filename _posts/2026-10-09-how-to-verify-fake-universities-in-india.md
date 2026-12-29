@@ -4,7 +4,7 @@ title: "How to Verify a Fake University in India: 7 Checks Before You Pay Any Fe
 metaTitle: "How to Check if a University Is Fake in India (2026): UGC List, DEB & 7 Verification Steps"
 excerpt: "Fake universities and misleading online programmes cost students money and years. Use these 7 checks, the official UGC and UGC-DEB portals, and the red-flag list before you pay a single rupee."
 category: "UGC News"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "7 min read"
 coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80"
 ---

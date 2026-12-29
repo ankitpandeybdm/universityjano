@@ -4,7 +4,7 @@ title: "Best Online BBA Universities in India (2026): Fees, NAAC & What You Actu
 metaTitle: "Best Online BBA Universities in India 2026: Fees & Comparison"
 excerpt: "Compare online BBA fees, NAAC grades and eligibility across UGC-DEB approved universities, with the trade-offs each option comes with, for students straight out of 12th."
 category: "Online Degrees"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "6 min read"
 coverImage: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80"
 ---

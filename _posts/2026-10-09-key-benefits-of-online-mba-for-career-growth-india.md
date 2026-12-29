@@ -4,7 +4,7 @@ title: "Key Benefits of an Online MBA for Career Growth in India (2026): What He
 metaTitle: "Benefits of Online MBA in India for Career Growth (2026): Cost, Flexibility, Recognition"
 excerpt: "An online MBA can help working professionals grow without a career break, but it is not a shortcut. Here are the real benefits, the limits, and how to choose a recognised programme."
 category: "Online MBA"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "8 min read"
 coverImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80"
 ---

@@ -4,7 +4,7 @@ title: "PG Diploma vs PGDM (Online, India 2026): Validity, AICTE vs UGC, MBA Equ
 metaTitle: "PG Diploma vs PGDM in India 2026: Validity, AICTE vs UGC-DEB, MBA Equivalence Explained"
 excerpt: "PG Diploma and PGDM sound alike but are regulated differently. Here is the real difference, who approves each, whether PGDM equals an MBA, how to check an online PGDM, and which one to choose."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: ""
 ---

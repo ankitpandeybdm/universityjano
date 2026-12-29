@@ -4,7 +4,7 @@ title: "UGC Entitled vs UGC Recognised Online Degree: What It Means and How to C
 metaTitle: "UGC Entitled vs UGC Recognised Online Degree (2026-27) | UniversityJano"
 excerpt: "Confused between UGC entitled and UGC recognised? Here is the simple difference, why it matters for your online degree, and how to verify any university on the DEB portal in 5 minutes."
 category: "Online Degrees"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "REPLACE_WITH_COVER_IMAGE_URL"
 ---

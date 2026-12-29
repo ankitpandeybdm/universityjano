@@ -4,7 +4,7 @@ title: "Education Loan for an Online Degree in India (2026): Who Gives It, What 
 metaTitle: "Education Loan for Online Degree in India 2026: Banks vs NBFCs, Eligibility & Tips"
 excerpt: "Can you get an education loan for an online MBA, MCA or BBA? Here is how banks and NBFCs treat UGC-DEB approved online degrees, what lenders check, how it differs from 0% EMI, and what to verify before you sign."
 category: "Guide"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "9 min read"
 coverImage: "/images/blog/education-loan-online-degree-india-2026.jpg"
 ---

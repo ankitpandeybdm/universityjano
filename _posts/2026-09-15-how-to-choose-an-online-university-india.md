@@ -4,7 +4,7 @@ title: "How to Choose an Online University in India: A Decision Framework That A
 metaTitle: "How to Choose an Online University in India — 2026 Framework"
 excerpt: "Most 'how to choose an online university' guides just list generic criteria. Here's an actual decision framework — what to weigh, what to ignore, and how to compare options without decision paralysis."
 category: "Online Degrees"
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "11 min read"
 coverImage: "https://images.unsplash.com/photo-1682426526537-9c80bcd1fd8b?auto=format&fit=crop&w=1200&q=80"
 ---
@@ -58,7 +58,7 @@ coverImage: "https://images.unsplash.com/photo-1682426526537-9c80bcd1fd8b?auto=f
   <p style="font-weight:600;color:#0b1b3d;margin-bottom:0.75rem;">Want a second, unbiased opinion on your shortlist?</p>
   <p style="color:#334155;margin-bottom:1rem;">Our counselling team doesn't earn more for recommending any particular university.</p>
   <a href="https://wa.me/919599128500" style="display:inline-block;background:#25D366;color:#fff;padding:0.65rem 1.4rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">💬 Ask on WhatsApp</a>
-  <a href="tel:18008905266" style="display:inline-block;background:transparent;color:#1d4ed8;border:2px solid #1d4ed8;padding:0.6rem 1.35rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Call 1800-890-5266</a>
+  <a href="tel:+919599128500" style="display:inline-block;background:transparent;color:#1d4ed8;border:2px solid #1d4ed8;padding:0.6rem 1.35rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Call 9599128500</a>
 </div>
 
 <h2>Budget: The Question to Ask Before Comparing Fees</h2>
