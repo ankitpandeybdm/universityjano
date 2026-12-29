@@ -6,7 +6,7 @@ excerpt: "A 1-2 sentence summary of the post. This also becomes the Google searc
 description: "Same as excerpt, or a slightly different SEO description — also under 160 characters."
 categories: [category-slug]
 tags: [keyword one, keyword two, keyword three]
-author: "Team UniversityJano"
+author: "Ankit Pandey"
 readTime: "5 min read"
 date: 2026-01-01 10:00:00 +0530
 coverImage: "https://images.unsplash.com/photo-XXXXXXX?auto=format&fit=crop&w=1200&q=80"

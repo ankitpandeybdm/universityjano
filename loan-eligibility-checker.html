@@ -184,19 +184,7 @@ title: "Education Loan Eligibility Checker for Online Degrees (Indicative)"
         <h3>What could help</h3>
         <ul id="lec-tips" class="tips"></ul>
 
-        <div id="lec-lead" style="margin-top:1.25rem;border-top:1px solid var(--lec-line);padding-top:1rem">
-          <h3 style="margin-top:0">Want real lender options?</h3>
-          <p style="margin:0 0 0.75rem;color:var(--lec-mut);font-size:0.95rem">A counsellor can check which banks and NBFCs may suit your profile, and help you with the documents.</p>
-          <div class="lec-field"><label for="ln">Your name</label><input id="ln" autocomplete="name"></div>
-          <div class="lec-field"><label for="lp">Mobile number</label><input id="lp" inputmode="numeric" autocomplete="tel" maxlength="10" placeholder="10-digit number"></div>
-          <label class="lec-consent"><input type="checkbox" id="lc"><span>I agree to be contacted by UniversityJano about education loan options. I understand my details are used only for this purpose.</span></label>
-          <div id="lec-lerr" class="lec-err" role="alert"></div>
-          <button type="button" id="lec-submit" class="lec-btn">Talk to a Counsellor</button>
-          <div id="lec-done" class="lec-hidden" style="margin-top:0.75rem">
-            <p style="margin:0 0 0.5rem"><strong>Thank you!</strong> We will contact you soon. For a faster reply, message us on WhatsApp.</p>
-            <a id="lec-wa" class="lec-btn wa" href="#" target="_blank" rel="noopener">💬 Continue on WhatsApp</a>
-          </div>
-        </div>
+        <div class="uj-nf" style="border:1px solid #e2e8f0;border-radius:14px;padding:1.25rem;background:#fff;color:#0f172a"><p style="margin:0 0 .8rem;font-weight:600">Baat karni ho to aap khud message ya call kijiye.</p><a class="btn btn-primary" href="https://wa.me/919599128500?text=Hi%2C%20I%20want%20free%20counselling" target="_blank" rel="noopener">WhatsApp 9599128500</a> <a class="btn" style="color:#1d4ed8;border:1px solid #cbd5e1" href="tel:+919599128500">Call 9599128500</a></div>
       </div>
       <p class="lec-note">This is an indicative estimate based on general rules of thumb, not a loan approval or offer. Each bank or NBFC decides on its own criteria, and the final decision depends on your documents and credit report. UniversityJano is an admission counselling platform, not a lender.</p>
     </section>
@@ -362,7 +350,7 @@ title: "Education Loan Eligibility Checker for Online Degrees (Indicative)"
     last = { fee: fee, need: need, tenure: years, rate: rate, zero: zero, band: band, verdict: key, emi: Math.round(needEmi), fit: Math.round(fitLoan) };
     $("lec-empty").classList.add("lec-hidden");
     $("lec-result").classList.remove("lec-hidden");
-    $("lec-done").classList.add("lec-hidden");
+    document.createElement("div").classList.add("lec-hidden");
     $("lec-result").scrollIntoView({ behavior: "smooth", block: "start" });
   });
 
@@ -376,8 +364,8 @@ title: "Education Loan Eligibility Checker for Online Degrees (Indicative)"
     return "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(msg);
   }
 
-  $("lec-submit").addEventListener("click", function () {
-    var err = $("lec-lerr");
+  document.createElement("div").addEventListener("click", function () {
+    var err = document.createElement("div");
     err.textContent = "";
     if (!last) { err.textContent = "Please check your eligibility first."; return; }
     var name = $("ln").value.trim();
@@ -400,17 +388,17 @@ title: "Education Loan Eligibility Checker for Online Degrees (Indicative)"
     payload.append("page", location.href);
     payload.append("submitted_at", new Date().toISOString());
 
-    var btn = $("lec-submit");
+    var btn = document.createElement("div");
     btn.disabled = true;
     function finish() {
       btn.classList.add("lec-hidden");
       $("lec-wa").href = waLink(name);
-      $("lec-done").classList.remove("lec-hidden");
+      document.createElement("div").classList.remove("lec-hidden");
     }
     if (CONFIG.leadEndpoint) {
       fetch(CONFIG.leadEndpoint, { method: "POST", mode: "no-cors", body: payload })
         .then(finish)
-        .catch(function () { btn.disabled = false; err.textContent = "Could not send right now. Please use WhatsApp instead."; $("lec-wa").href = waLink(name); $("lec-done").classList.remove("lec-hidden"); });
+        .catch(function () { btn.disabled = false; err.textContent = "Could not send right now. Please use WhatsApp instead."; $("lec-wa").href = waLink(name); document.createElement("div").classList.remove("lec-hidden"); });
     } else {
       finish();
     }

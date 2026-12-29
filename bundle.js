@@ -2914,13 +2914,13 @@ window.Header = function (_ref) {
       color: '#fed7aa'
     }
   }, "\uD83D\uDCDE Helpline: ", React.createElement("a", {
-    href: "tel:18008905266",
+    href: "tel:+919599128500",
     style: {
       color: '#fff',
       fontWeight: '700',
       textDecoration: 'none'
     }
-  }, "1800-890-5266"))))), React.createElement("nav", {
+  }, "9599128500"))))), React.createElement("nav", {
     className: "header-nav"
   }, React.createElement("div", {
     className: "container header-container"
@@ -3123,7 +3123,7 @@ window.Header = function (_ref) {
       fontWeight: '700'
     }
   }, React.createElement("span", null, "\uD83D\uDCAC"), " WhatsApp Direct (Instant)"), React.createElement("a", {
-    href: "tel:18008905266",
+    href: "tel:+919599128500",
     className: "btn btn-secondary btn-block",
     style: {
       textDecoration: 'none',
@@ -3133,7 +3133,7 @@ window.Header = function (_ref) {
       gap: '0.5rem',
       fontWeight: '700'
     }
-  }, React.createElement("span", null, "\uD83D\uDCDE"), " Call Helpline (1800-890-5266)"))), React.createElement("div", {
+  }, React.createElement("span", null, "\uD83D\uDCDE"), " Call Helpline (9599128500)"))), React.createElement("div", {
     className: "mobile-bottom-dock"
   }, React.createElement("a", {
     href: "/",
@@ -3881,7 +3881,7 @@ window.CompareModal = function (_ref5) {
     }
   }, "Get Free Comparative Call")))));
 };
-window.AIWizardModal = function (_ref6) {
+window.__oldWiz = function (_ref6) {
   var onClose = _ref6.onClose,
     onCompleteShortlist = _ref6.onCompleteShortlist,
     onOpenLeadModal = _ref6.onOpenLeadModal;
@@ -5079,7 +5079,9 @@ window.UGCVerifier = function (_ref9) {
     }, faq.a));
   })))));
 };
-window.LeadCaptureModal = function (_ref10) {
+window.LeadCaptureModal = window.AIWizardModal = function (p) { var h = window.React.createElement; var b = {display:"block",margin:".6rem 0",padding:".8rem",borderRadius:"10px",background:"#f97316",color:"#fff",fontWeight:700,textDecoration:"none"};
+return h("div",{onClick:p.onClose,style:{position:"fixed",inset:0,background:"rgba(0,0,0,.55)",zIndex:9999,display:"flex",alignItems:"center",justifyContent:"center",padding:"1rem"}}, h("div",{onClick:function(e){e.stopPropagation()},style:{background:"#fff",color:"#0f172a",borderRadius:"14px",padding:"1.5rem",maxWidth:"340px",width:"100%",textAlign:"center"}}, h("h3",null,"Free counselling"), h("a",{href:"https://wa.me/919599128500?text=Hi%2C%20I%20want%20free%20counselling",target:"_blank",rel:"noopener",style:b},"WhatsApp 9599128500"), h("a",{href:"tel:+919599128500",style:b},"Call 9599128500"), h("button",{type:"button",onClick:p.onClose},"Close"))); };
+window.__oldLead = function (_ref10) {
   var _ref10$initialData = _ref10.initialData,
     initialData = _ref10$initialData === void 0 ? {} : _ref10$initialData,
     onClose = _ref10.onClose,
@@ -5976,7 +5978,7 @@ window.Footer = function (_ref14) {
       gap: '0.35rem',
       fontSize: '0.85rem'
     }
-  }, React.createElement("span", null, "\uD83D\uDCDE Student Helpline: ", React.createElement("strong", null, "1800-890-5266")), React.createElement("span", null, "\u2709\uFE0F Admissions: ", React.createElement("strong", null, "help@universityjano.com")), React.createElement("span", null, "\uD83D\uDCCD Head Office: Knowledge Park, New Delhi & Tech Corridor, Bangalore"))), React.createElement("div", {
+  }, React.createElement("span", null, "\uD83D\uDCDE Student Helpline: ", React.createElement("strong", null, "9599128500")), React.createElement("span", null, "\u2709\uFE0F Admissions: ", React.createElement("strong", null, "help@universityjano.com")), React.createElement("span", null, "\uD83D\uDCCD Office: Greater Noida West, Uttar Pradesh"))), React.createElement("div", {
     className: "footer-col"
   }, React.createElement("h4", null, "Online Postgraduate Degrees"), React.createElement("ul", {
     className: "footer-links"
@@ -6985,7 +6987,7 @@ window.UniversityDetailPage = function (_ref16) {
       fontSize: '0.8rem',
       color: 'var(--text-subtle)'
     }
-  }, "\uD83D\uDCDE Helpline: ", React.createElement("strong", null, "1800-890-5266"), " (Toll-Free)")))))));
+  }, "\uD83D\uDCDE Helpline: ", React.createElement("strong", null, "9599128500"), " (Toll-Free)")))))));
 };
 window.ComparePage = function (_ref17) {
   var compareList = _ref17.compareList,
