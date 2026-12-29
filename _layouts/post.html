@@ -35,7 +35,7 @@
   "headline": {{ page.title | jsonify }},
   "description": {{ page.description | default: page.excerpt | strip_html | truncate: 160 | jsonify }},
   "image": {{ page.coverImage | default: page.image | absolute_url | jsonify }},
-  "author": { "@type": "Organization", "name": {{ page.author | default: "Team UniversityJano" | jsonify }} },
+  "author": { "@type": "Person", "name": "Ankit Pandey", "url": "https://universityjano.com/about.html" },
   "datePublished": "{{ page.date | date_to_xmlschema }}",
   "publisher": {
     "@type": "Organization",
@@ -69,7 +69,7 @@
     <span>&middot;</span>
     <span>{{ page.readTime | default: "5 min read" }}</span>
     <span>&middot;</span>
-    <span>By {{ page.author | default: "Team UniversityJano" }}</span>
+    <span>By <a href="/about.html">Ankit Pandey</a>, 10+ years of experience as admission consultant</span>
   </div>
   <h1>{{ page.title }}</h1>
   {% assign cover = page.coverImage | default: page.image %}
