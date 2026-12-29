@@ -30,9 +30,9 @@ window.Footer = function({ onNavigate, onOpenWizard, onOpenCounselling }) {
               India's #1 AI-powered online degree and college discovery platform. Sahi University Jano, Sahi Career Chuno!
             </p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem', fontSize: '0.85rem' }}>
-              <span>📞 Student Helpline: <strong>1800-890-5266</strong></span>
+              <span>📞 Student Helpline: <strong>9599128500</strong></span>
               <span>✉️ Admissions: <strong>help@universityjano.com</strong></span>
-              <span>📍 Head Office: Knowledge Park, New Delhi & Tech Corridor, Bangalore</span>
+              <span>📍 Office: Greater Noida West, Uttar Pradesh</span>
             </div>
           </div>
 

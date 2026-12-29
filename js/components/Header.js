@@ -25,7 +25,7 @@ window.Header = function({
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '1.25rem' }}>
             <span style={{ fontSize: '0.8rem', color: '#fed7aa' }}>
-              📞 Helpline: <a href="tel:18008905266" style={{ color: '#fff', fontWeight: '700', textDecoration: 'none' }}>1800-890-5266</a>
+              📞 Helpline: <a href="tel:+919599128500" style={{ color: '#fff', fontWeight: '700', textDecoration: 'none' }}>9599128500</a>
             </span>
           </div>
         </div>
@@ -209,8 +209,8 @@ window.Header = function({
           <a href="https://wa.me/919599128500?text=Hi%2C%20I%20want%20free%20counselling%20for%20Online%20Degrees" target="_blank" rel="noopener" className="btn btn-primary btn-block" style={{ background: '#25D366', borderColor: '#25D366', textDecoration: 'none', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem', fontWeight: '700' }}>
             <span>💬</span> WhatsApp Direct (Instant)
           </a>
-          <a href="tel:18008905266" className="btn btn-secondary btn-block" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem', fontWeight: '700' }}>
-            <span>📞</span> Call Helpline (1800-890-5266)
+          <a href="tel:+919599128500" className="btn btn-secondary btn-block" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem', fontWeight: '700' }}>
+            <span>📞</span> Call Helpline (9599128500)
           </a>
         </div>
       </div>

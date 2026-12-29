@@ -491,7 +491,7 @@ window.UniversityDetailPage = function({
 
               <div style={{ marginTop: '1.25rem', paddingTop: '1.25rem', borderTop: '1px solid var(--border-light)', textAlign: 'center' }}>
                 <span style={{ fontSize: '0.8rem', color: 'var(--text-subtle)' }}>
-                  📞 Helpline: <strong>1800-890-5266</strong> (Toll-Free)
+                  📞 Helpline: <strong>9599128500</strong> (Toll-Free)
                 </span>
               </div>
             </div>
