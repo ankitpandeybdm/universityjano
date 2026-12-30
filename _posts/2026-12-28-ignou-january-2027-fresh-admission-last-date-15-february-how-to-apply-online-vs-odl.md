@@ -116,3 +116,5 @@ coverImage: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=f
 </div>
 
 <p><em>Last updated: 28 December 2026. IGNOU dates are summarised from IGNOU's admission and re-registration portals and news reports (Careers360, Shiksha, Haribhoomi, Dainik Jagran, Collegedunia) published between 21 and 24 December 2026. Dates and programme lists can change, so confirm on the official IGNOU portals before you apply. Fees quoted from our database are as listed and may change.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/universities/ignou-online.html">IGNOU</a></li></ul></section>

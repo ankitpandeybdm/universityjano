@@ -134,3 +134,5 @@ coverImage: "/images/blog/education-loan-online-degree-india-2026.jpg"
 </div>
 
 <p><small>Disclaimer: this article is general information, not financial or tax advice. Loan policies, rates and tax rules change, and each lender decides on its own terms. Confirm details with the lender and a qualified adviser, and verify the university's recognition on <a href="https://deb.ugc.ac.in" target="_blank" rel="noopener">deb.ugc.ac.in</a> before paying any fee.</small></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/12/16/how-to-list-online-degree-on-resume-linkedin-india-2027-wording-verification-interview/">How to List an Online Degree on Your Resume and LinkedIn in India</a></li></ul></section>

@@ -85,3 +85,5 @@ coverImage: "https://images.unsplash.com/photo-1758270705518-b61b40527e76?auto=f
   <a href="tel:+919599128500" style="display:inline-block;background:#1d4ed8;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Call 9599128500</a>
   <a href="https://wa.me/919599128500" style="display:inline-block;background:#25D366;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">💬 Chat on WhatsApp</a>
 </div>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/09/23/nmims-online-cdoe-complete-guide-2026/">NMIMS Online</a></li></ul></section>

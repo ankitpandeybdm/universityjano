@@ -149,3 +149,5 @@ coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=f
 </div>
 
 <p><em>Updated for the January 2027 batch. Last updated: 18 November 2026. This article summarises third-party pages, which may be incomplete, inconsistent or out of date, and is not an endorsement. We have not independently verified IGNOU's current fees, dates or approvals. IGNOU revises fees and schedules, so confirm every detail on IGNOU's official website and the official UGC, UGC-DEB and AICTE websites before you pay.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/11/18/online-mba-operations-supply-chain-2027-fees-syllabus-careers/">Online MBA in Operations and Supply Chain Management 2027</a></li><li><a href="/blog/2026/11/11/online-mca-january-2027-admission-last-date-eligibility-fees/">Online MCA January 2027 Admission</a></li><li><a href="/universities/ignou-online.html">IGNOU</a></li><li><a href="/blog/2026/11/17/online-mba-fees-india-2027-january-batch-total-cost/">Online MBA Fees in India 2027</a></li></ul></section>

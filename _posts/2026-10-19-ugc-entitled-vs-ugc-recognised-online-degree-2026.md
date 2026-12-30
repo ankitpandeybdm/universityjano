@@ -184,3 +184,5 @@ coverImage: "REPLACE_WITH_COVER_IMAGE_URL"
 </div>
 
 <p><em>Last updated: 19 October 2026. UGC lists and rules are updated by the UGC-DEB from time to time. This article is for general guidance. Always confirm the latest status on deb.ugc.ac.in and the official notice of the exam or employer you are targeting.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/12/19/agniveer-after-4-years-online-degree-options-2027-ignou-seva-nidhi-budget/">Agniveer After 4 Years</a></li><li><a href="/blog/2026/12/20/ugc-franchise-model-edtech-online-degree-not-recognised-how-to-check-2027/">UGC Warns Against EdTech Franchise Model</a></li><li><a href="/blog/2026/12/19/phd-after-online-degree-india-2027-ugc-rules-net-eligibility-part-time/">PhD After an Online Degree in India</a></li><li><a href="/blog/2026/12/08/courses-banned-online-degree-ugc-2027-complete-list/">Courses Banned in Online and Distance Degrees in India</a></li></ul></section>

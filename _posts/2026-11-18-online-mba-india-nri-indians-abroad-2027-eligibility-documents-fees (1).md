@@ -143,3 +143,5 @@ coverImage: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=f
 </div>
 
 <p><em>Updated for the January 2027 batch. Last updated: 18 November 2026. Admission rules for NRI and foreign applicants, fees, documents and recognition abroad vary by university, country and authority, and change over time. This article summarises published pages and is general information, not legal, immigration or professional advice. Confirm every detail with the university, the relevant foreign authority and the official UGC, UGC-DEB and AICTE websites before you pay.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/11/18/online-mba-defence-personnel-government-employees-2027-concessions/">Online MBA for Defence Personnel, Ex-Servicemen and Government Employees in 2027</a></li></ul></section>

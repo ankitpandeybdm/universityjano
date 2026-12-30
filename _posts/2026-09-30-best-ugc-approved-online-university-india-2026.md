@@ -61,3 +61,5 @@ coverImage: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=form
   <a href="{{ '/best-university-for-online-degree.html' | relative_url }}" style="display:inline-block;background:#1d4ed8;color:#fff;padding:0.65rem 1.4rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">View the Full Ranking →</a>
   <a href="{{ '/ugc-verifier.html' | relative_url }}" style="display:inline-block;background:transparent;color:#1d4ed8;border:2px solid #1d4ed8;padding:0.6rem 1.35rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Verify UGC-DEB Approval</a>
 </div>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/11/16/ugc-deb-approved-online-universities-list-2026-27-how-to-verify/">UGC-DEB Approved Online Universities 2026-27</a></li></ul></section>

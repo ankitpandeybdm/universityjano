@@ -121,3 +121,5 @@ coverImage: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=f
 </div>
 
 <p><em>Updated for the January 2027 batch. Last updated: 17 November 2026. Eligibility, fees, duration and approvals change by university and session, and the figures above are third-party estimates, not offers. This is general information, not professional advice. Confirm every detail with the university and on the official UGC, UGC-DEB and AICTE websites before you pay.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/11/17/online-mba-for-women-2027-career-break-scholarships-returnship/">Online MBA for Women in 2027</a></li><li><a href="/blog/2026/10/27/wilp-vs-online-mba-vs-regular-mba-which-to-choose-2026/">WILP vs Online MBA vs Regular MBA in India</a></li><li><a href="/blog/2026/11/17/online-mba-emi-education-loan-scholarship-january-2027-batch/">Online MBA EMI, Education Loan or Scholarship</a></li><li><a href="/blog/2026/11/17/online-mba-fees-india-2027-january-batch-total-cost/">Online MBA Fees in India 2027</a></li></ul></section>

@@ -150,3 +150,5 @@ coverImage: "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=f
 </div>
 
 <p><em>Last updated: 16 November 2026. Eligibility, fees, subjects, approvals and recruitment rules change by university, session and recruiter. This is general information, not professional advice. Confirm every detail with the university, the recruiter and the official UGC and UGC-DEB websites before you pay.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/11/18/online-bba-india-2027-eligibility-scope-what-after-bba/">Online BBA in India 2027</a></li><li><a href="/blog/2026/11/13/online-mcom-india-2026-eligibility-fees-specialisations-scope/">Online M.Com in India</a></li></ul></section>

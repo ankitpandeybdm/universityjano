@@ -364,3 +364,5 @@ coverImage: "REPLACE_WITH_COVER_IMAGE_URL"
 </div>
 
 <p><em>Last updated: 19 October 2026. Dates, fees and UGC lists change. Fees shown are official programme fees without discounts, as listed in our directory at the time of writing. Always confirm the latest details on the university website and deb.ugc.ac.in before you pay.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/11/11/online-mca-january-2027-admission-last-date-eligibility-fees/">Online MCA January 2027 Admission</a></li><li><a href="/blog/2026/11/17/online-mba-emi-education-loan-scholarship-january-2027-batch/">Online MBA EMI, Education Loan or Scholarship</a></li><li><a href="/blog/2026/11/17/online-mba-fees-india-2027-january-batch-total-cost/">Online MBA Fees in India 2027</a></li></ul></section>

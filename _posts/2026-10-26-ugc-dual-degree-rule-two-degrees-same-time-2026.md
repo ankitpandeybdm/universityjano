@@ -141,3 +141,5 @@ coverImage: ""
 </div>
 
 <p><em>Last updated: 26 October 2026. This is general information, not professional or legal advice. UGC guidelines, university rules and approvals can change, so confirm them on the official UGC and UGC-DEB websites and with your universities before acting.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/12/19/phd-after-online-degree-india-2027-ugc-rules-net-eligibility-part-time/">PhD After an Online Degree in India</a></li></ul></section>

@@ -146,3 +146,5 @@ coverImage: "https://images.unsplash.com/photo-1758611971587-ddc6656822d9?auto=f
 </div>
 
 <p><em>Last updated: 19 October 2026. Exam formats are as listed on UniversityJano university pages and may change by session and programme. Always confirm the exam mode, rules and dates with the university, and verify its UGC-DEB recognition on the official portal, before you take admission.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/12/19/agniveer-after-4-years-online-degree-options-2027-ignou-seva-nidhi-budget/">Agniveer After 4 Years</a></li><li><a href="/blog/2026/12/16/how-to-list-online-degree-on-resume-linkedin-india-2027-wording-verification-interview/">How to List an Online Degree on Your Resume and LinkedIn in India</a></li></ul></section>

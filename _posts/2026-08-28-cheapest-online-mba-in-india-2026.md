@@ -134,3 +134,5 @@ Don't guess your way through 25+ university websites and conflicting fee PDFs. [
 
 ---
 *Disclaimer: Fee figures, approval status, and EMI terms are subject to change every admission cycle. Always verify current details directly with the university and the official UGC-DEB portal (deb.ugc.ac.in) before enrolling.*
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/12/07/online-mba-early-bird-offers-december-2026-real-deadlines-pressure-marketing/">Online MBA Early-Bird Offers and Year-End Discounts</a></li><li><a href="/online-mba-vignan-university.html">Online MBA at Vignan&#x27;s Foundation for Science, Technology &amp; Research Online 2026-27</a></li><li><a href="/online-mba-ignou.html">Online MBA at IGNOU</a></li><li><a href="/online-mba-mizoram-university.html">Online MBA at Mizoram University Online</a></li></ul></section>

@@ -158,3 +158,5 @@ coverImage: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=f
 </div>
 
 <p><em>Updated for the January 2027 batch. Last updated: 18 November 2026. Admission steps, documents, fees and deadlines vary by university and session. This is general information, not professional advice. Confirm every detail with the university and on the official UGC, UGC-DEB and AICTE websites before you pay.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/11/18/online-mba-defence-personnel-government-employees-2027-concessions/">Online MBA for Defence Personnel, Ex-Servicemen and Government Employees in 2027</a></li></ul></section>

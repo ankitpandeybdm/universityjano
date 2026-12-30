@@ -140,3 +140,5 @@ coverImage: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=f
 </div>
 
 <p><em>Last updated: 9 December 2026. This article summarises published reports about IGNOU's January 2027 re-registration and is not an official IGNOU notice. Dates, fees and rules can change. Confirm every detail on the official IGNOU website and re-registration portal, or with your Regional Centre, before you pay.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/universities/ignou-online.html">IGNOU</a></li></ul></section>

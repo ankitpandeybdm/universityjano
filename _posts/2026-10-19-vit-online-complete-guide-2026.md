@@ -129,3 +129,5 @@ coverImage: "https://images.unsplash.com/photo-1763568258458-ef825ca23fdd?auto=f
 </div>
 
 <p><em>Last updated: 19 October 2026. Fees, eligibility and dates are from third-party listings and VIT's public admissions pages, and they can change or differ from VIT Online's own notice. Always confirm the latest details with VIT Online and verify recognition on deb.ugc.ac.in before you take admission.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/09/23/nmims-online-cdoe-complete-guide-2026/">NMIMS Online</a></li></ul></section>

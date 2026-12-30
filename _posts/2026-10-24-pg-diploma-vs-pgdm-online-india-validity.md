@@ -131,3 +131,5 @@ coverImage: ""
 </div>
 
 <p><em>Last updated: 24 October 2026. This is general information, not professional or legal advice. Approvals, equivalence status, fees and eligibility change by institute and session, so confirm them with the institute and on the official AICTE, AIU and UGC-DEB websites before acting.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/11/16/online-pg-diploma-fees-india-2026-what-you-really-pay/">Online PG Diploma Fees in India</a></li></ul></section>

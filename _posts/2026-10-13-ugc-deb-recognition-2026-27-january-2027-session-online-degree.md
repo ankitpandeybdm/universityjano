@@ -120,3 +120,5 @@ coverImage: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=f
 </div>
 
 <p><small>Source note: this article is based on UGC public notices and student guidelines on the official UGC-DEB portal. UGC dates and lists can change, so confirm the latest notice at <a href="https://deb.ugc.ac.in" target="_blank" rel="noopener">deb.ugc.ac.in</a> before you decide.</small></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/11/16/ugc-deb-approved-online-universities-list-2026-27-how-to-verify/">UGC-DEB Approved Online Universities 2026-27</a></li></ul></section>

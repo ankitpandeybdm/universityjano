@@ -175,3 +175,5 @@ coverImage: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBo
 </div>
 
 <p><em>Last updated: 28 October 2026. Programme lists, fees, eligibility and approvals are taken from the university's online site and public listings at the time of writing and change by session. Third-party fee figures do not all agree. This is general information, not professional advice. Confirm every detail with the university and on the official UGC-DEB website before you pay.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/online-bcom-arka-jain-university.html">Online BCom at Arka Jain University Online 2026-27</a></li><li><a href="/online-bca-arka-jain-university.html">Online BCA at Arka Jain University Online 2026-27</a></li><li><a href="/online-mca-arka-jain-university.html">Online MCA at Arka Jain University Online 2026-27</a></li><li><a href="/online-bba-arka-jain-university.html">Online BBA at Arka Jain University Online 2026-27</a></li></ul></section>

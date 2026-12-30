@@ -133,3 +133,5 @@ coverImage: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=f
 </div>
 
 <p><em>Updated for the January 2027 batch. Last updated: 17 November 2026. Fees, specialisations, eligibility, approvals and professional-body rules change, and the figures above are third-party estimates, not offers. This is general information, not financial or professional advice. Confirm every detail with the university, the professional bodies and the official UGC and UGC-DEB websites before you pay.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/11/17/online-bba-bca-fees-india-2026-total-cost-how-to-compare/">Online BBA and BCA Fees in India</a></li><li><a href="/blog/2026/11/13/online-mcom-india-2026-eligibility-fees-specialisations-scope/">Online M.Com in India</a></li></ul></section>

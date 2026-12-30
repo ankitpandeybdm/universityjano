@@ -103,3 +103,5 @@ coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=f
 </div>
 
 <p><em>Last updated: 28 December 2026. CUET PG dates, fee and exam details are summarised from reports of the NTA notification (Careers360, Adda247, Shiksha, Business Standard, Physics Wallah) and are not a substitute for the official information bulletin. Always confirm on nta.gov.in. Online programme details change by session, so verify approval and fees on the official UGC-DEB portal and the university's website.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/online-mcom-amu.html">Online MCom at Aligarh Muslim University Centre for Distance and Online Education 2026-27</a></li></ul></section>

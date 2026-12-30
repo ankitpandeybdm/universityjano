@@ -145,3 +145,5 @@ coverImage: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvM
 </script>
 
 <p><em>Last updated: 30 October 2026. Eligibility, fees, specialisations and approvals change by university and session. This is general information, not professional advice. Confirm every detail with the university and on the official UGC and UGC-DEB websites before you pay.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/11/18/online-bba-india-2027-eligibility-scope-what-after-bba/">Online BBA in India 2027</a></li></ul></section>

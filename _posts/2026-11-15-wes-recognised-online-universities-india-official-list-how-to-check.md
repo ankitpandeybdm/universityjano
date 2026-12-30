@@ -145,3 +145,5 @@ coverImage: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=f
 </div>
 
 <p><em>Last updated: 15 November 2026. WES procedures, fees, timelines, accepted documents and the rules of immigration authorities, universities and licensing bodies change. This is general information, not immigration, legal or professional advice, and we cannot guarantee any evaluation outcome. Confirm every detail on the official WES website and with the institution or authority you are applying to before you pay.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/12/16/how-to-list-online-degree-on-resume-linkedin-india-2027-wording-verification-interview/">How to List an Online Degree on Your Resume and LinkedIn in India</a></li><li><a href="/blog/2026/12/20/ugc-franchise-model-edtech-online-degree-not-recognised-how-to-check-2027/">UGC Warns Against EdTech Franchise Model</a></li></ul></section>

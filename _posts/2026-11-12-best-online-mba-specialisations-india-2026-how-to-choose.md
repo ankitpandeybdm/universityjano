@@ -175,3 +175,5 @@ coverImage: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=f
 </div>
 
 <p><em>Last updated: 12 November 2026. Specialisations, fees, approvals, syllabus and hiring trends change by university, session and employer. This is general information, not professional advice. Confirm every detail with the university, the recruiter and the official UGC and UGC-DEB websites before you pay.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/12/16/online-mba-scholarships-fee-concessions-india-2027-merit-defence-alumni-how-to-claim/">Online MBA Scholarships and Fee Concessions in India</a></li><li><a href="/blog/2026/10/27/wilp-vs-online-mba-vs-regular-mba-which-to-choose-2026/">WILP vs Online MBA vs Regular MBA in India</a></li></ul></section>

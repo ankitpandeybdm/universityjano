@@ -142,3 +142,5 @@ coverImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=f
 </div>
 
 <p><em>Last updated: 5 November 2026. Sources: UGC notices on recognition of ODL and online programmes for 2026-27 and on earlier admission deadline extensions, the UGC-DEB portal, and the programme pages on UniversityJano. Dates, fees, eligibility and recognition status change by university and session, so always confirm on the official UGC-DEB website and your university's website before you pay. This is general information, not professional advice.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/08/27/online-bba-vs-online-bca-india-2026/">Online BBA vs Online BCA in India</a></li><li><a href="/blog/2026/11/17/online-bba-bca-fees-india-2026-total-cost-how-to-compare/">Online BBA and BCA Fees in India</a></li></ul></section>

@@ -57,3 +57,5 @@ coverImage: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=form
   <a href="{{ '/best-university-for-online-degree.html' | relative_url }}" style="display:inline-block;background:#1d4ed8;color:#fff;padding:0.65rem 1.4rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">View the Full Ranking →</a>
   <a href="https://wa.me/919599128500" style="display:inline-block;background:#25D366;color:#fff;padding:0.65rem 1.4rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">💬 Ask on WhatsApp</a>
 </div>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/online-bba-amu.html">Online BBA at Aligarh Muslim University Centre for Distance and Online Education 2026-27</a></li><li><a href="/online-bba-bvdu.html">Online BBA at Bharati Vidyapeeth Deemed University Online</a></li><li><a href="/online-bba-chandigarh-university.html">Online BBA at Chandigarh University Online</a></li><li><a href="/online-bba-arka-jain-university.html">Online BBA at Arka Jain University Online 2026-27</a></li></ul></section>

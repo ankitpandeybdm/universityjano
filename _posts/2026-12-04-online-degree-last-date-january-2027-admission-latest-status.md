@@ -111,3 +111,5 @@ coverImage: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=f
 </div>
 
 <p><em>Last updated: 28 December 2026 (IGNOU dates updated; other dates as of 4 December 2026). Admission dates, UGC-DEB notices and university deadlines change, and this article reflects the information we could find on its date. It is general information, not professional advice. Confirm every date and approval on the official UGC and UGC-DEB websites and your university's admission page before you pay.</em></p>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/11/11/online-mca-january-2027-admission-last-date-eligibility-fees/">Online MCA January 2027 Admission</a></li></ul></section>

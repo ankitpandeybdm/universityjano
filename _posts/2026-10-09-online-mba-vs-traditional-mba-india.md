@@ -96,3 +96,5 @@ coverImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=f
   <a href="https://wa.me/919599128500" style="display:inline-block;background:#3cb878;color:#fff;padding:0.7rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">💬 Chat on WhatsApp</a>
   <a href="{{ '/universities/' | relative_url }}" style="display:inline-block;background:transparent;color:#3f72c4;border:2px solid #3f72c4;padding:0.65rem 1.45rem;border-radius:8px;text-decoration:none;font-weight:600;margin:0.3rem;">Browse All Universities</a>
 </div>
+
+<section class="uj-rel" style="max-width:760px;margin:2rem auto;padding:0 1.25rem"><h2 style="font-size:1.2rem">Related guides</h2><ul><li><a href="/blog/2026/08/22/online-mba-no-excuses-career-upgrade/">Why an Online MBA Is the "No-Excuses" Upgrade Your Career Needs</a></li><li><a href="/online-mba-sharda-university.html">Online MBA at Sharda University Online</a></li><li><a href="/online-mba-upes.html">Online MBA at UPES Online</a></li><li><a href="/online-mba-amrita.html">Online MBA at Amrita Vishwa Vidyapeetham Ahead Online 2026-27</a></li></ul></section>
